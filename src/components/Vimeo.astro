@@ -1,0 +1,27 @@
+---
+// Click-to-play Vimeo embed. Shows the video's thumbnail and a play button and
+// only loads Vimeo's player (~600 KB of scripts) when someone presses play.
+import Img from './Img.astro'
+import type {ImageRef} from '../lib/media'
+
+interface Props {
+  id: string
+  hash: string | null
+  title: string
+  ratio: number
+  thumb: ImageRef | null
+  sizes: string
+}
+const {id, hash, title, ratio, thumb, sizes} = Astro.props
+const params = new URLSearchParams({...(hash ? {h: hash} : {}), autoplay: '1', dnt: '1', title: '0', byline: '0', portrait: '0'})
+const src = `https://player.vimeo.com/video/${id}?${params}`
+---
+
+<div class="video-block__frame" style={`--ratio: ${ratio}`}>
+  <button type="button" class="vimeo-facade" data-vimeo-src={src} data-vimeo-title={title} aria-label={`Play video: ${title}`}>
+    {thumb && <Img image={thumb} sizes={sizes} alt="" />}
+    <span class="vimeo-facade__play" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M4 2.5v15l13-7.5z"></path></svg>
+    </span>
+  </button>
+</div>

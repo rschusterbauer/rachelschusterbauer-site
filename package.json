@@ -1,16 +1,33 @@
 {
   "name": "rachelschusterbauer-site",
-  "type": "module",
-  "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "description": "rachelschusterbauer.com: Astro site on Cloudflare Workers, with a Sanity Studio media archive",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "studio"
+  ],
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "fetch-images": "node scripts/fetch-images.mjs"
+    "preview": "astro build && wrangler dev",
+    "check": "astro check",
+    "deploy": "astro build && wrangler deploy",
+    "media:fetch": "node scripts/migrate/fetch-media.mjs",
+    "media:videos": "node scripts/migrate/fetch-videos.mjs",
+    "media:backup": "node --env-file-if-exists=.env scripts/backup-to-sanity.mjs",
+    "studio": "npm run dev --workspace studio",
+    "studio:deploy": "npm run deploy --workspace studio"
   },
   "dependencies": {
-    "astro": "^7.4.14",
-    "js-yaml": "^5.5.1"
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@sanity/client": "^8.17.0",
+    "sharp": "^0.34.5",
+    "wrangler": "^4.168.0"
   }
 }

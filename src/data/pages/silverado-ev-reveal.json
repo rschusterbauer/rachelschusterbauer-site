@@ -1,0 +1,210 @@
+{
+  "slug": "work/silverado-ev-reveal",
+  "title": "Silverado EV Reveal",
+  "description": null,
+  "sections": [
+    {
+      "id": "667af089f5fe704ca3349a61",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/sev-masthead.mp4",
+        "poster": "/media/video/sev-masthead.jpg",
+        "opacity": 1,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": []
+    },
+    {
+      "id": "667af089f5fe704ca3349a64",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 10
+      },
+      "blocks": [
+        {
+          "id": "9a6de6af57680c424f28",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            9,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Silverado EV Reveal</h2>"
+        },
+        {
+          "id": "9f5d736514508267f784",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">In record time and with a compact team, we crafted a tailor-made website to ignite enthusiasm for the first ever Silverado EV.</p><pre><code>Role: Creative Director\nCGI: Biploar Studio</code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "667c29e71f67c75b49351b27",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 6,
+        "d": 20
+      },
+      "blocks": [
+        {
+          "id": "fb04c82595004b7692a0",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            2,
+            4,
+            19,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "video",
+          "src": "/media/video/aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56.mp4",
+          "poster": "/media/video/aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "66c4eb1c828ebd1cbe63098e",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc19bf15d121644c96251",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/4c68cf8e-sev-1-detail4.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/7e0fb4c8-sev-1-detail.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4eb34f7949b5d0e9452cc",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "6684a09b6fb73b0cc8c50d3f",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 4
+}

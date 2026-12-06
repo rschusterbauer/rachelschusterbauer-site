@@ -1,0 +1,22 @@
+---
+interface Props {
+  items: string[]
+  speed: number
+}
+const {items, speed} = Astro.props
+// Squarespace speed 0.5 ≈ one loop every ~30s at desktop width.
+const duration = Math.round(15 / Math.max(speed, 0.1))
+---
+
+<div class="marquee" style={`--marquee-duration: ${duration}s`}>
+  <p class="visually-hidden">{items.filter((i) => i.trim() !== '⁎').join(', ')}</p>
+  {
+    [0, 1].map(() => (
+      <div class="marquee__track" aria-hidden="true">
+        {[...items, ...items].map((item) => (
+          <p class="marquee__item">{item}</p>
+        ))}
+      </div>
+    ))
+  }
+</div>

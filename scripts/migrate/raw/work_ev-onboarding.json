@@ -1,0 +1,445 @@
+{
+ "file": "work_ev-onboarding.html",
+ "title": "Chevy EV Onboarding \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/66c6812bfbbd9e6686775480/1724294870497/EV-Onboarding-Landing-v3.gif?format=1500w",
+ "sections": [
+  {
+   "id": "66c6812bfbbd9e6686775473",
+   "theme": "dark-bold",
+   "height": "large",
+   "customHeight": 1,
+   "vAlign": "top",
+   "bgMode": "video",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgVideo": {
+    "id": "d52465ed-fce0-41b2-8975-1e66cd872804",
+    "filename": "Onboarding-Masthead.mp4",
+    "filter": 6,
+    "filterStrength": 92,
+    "speed": 1,
+    "provider": "native",
+    "url": null,
+    "ar": 1.7777777777777777
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark-bold\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--top dark-bold' data-section-id=\"66c6812bfbbd9e6686775473\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--top&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;dark-bold&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;video&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 1, &quot;filter&quot;: 6, &quot;filterStrength&quot;: 92, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;native&quot;, &quot;nativeVideoContentItem&quot;: { &quot;id&quot;: &quot;66c681acc830484967162eec&quot;, &quot;recordType&quot;: 61, &quot;addedOn&quot;: 1724285356580, &quot;updatedOn&quot;: 1724285356580, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;d52465ed-fce0-41b2-8975-1e66cd872804&quot;, &quot;systemDataVariants&quot;: &quot;1920:1080,640:360&quot;, &quot;systemDataSourceType&quot;: &quot;mp4&quot;, &quot;filename&quot;: &quot;Onboarding-Masthead.mp4&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 1, &quot;contentType&quot;: &quot;video/mp4&quot;, &quot;structuredContent&quot;: { &quot;_type&quot;: &quot;SqspHostedVideo&quot;, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;audioCodec&quot;: &quot;aac&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/d52465ed-fce0-41b2-8975-1e66cd872804/{variant}&quot;, &quot;alexandriaLibraryId&quot;: &quot;667af06da1c9800569662e9b&quot;, &quot;aspectRatio&quot;: 1.7777777777777777, &quot;durationSeconds&quot;: 10.243567 }, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;audioCodec&quot;: &quot;aac&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/"
+  },
+  {
+   "id": "66c6812bfbbd9e6686775476",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 11,
+    "d": 9
+   },
+   "blocks": [
+    {
+     "id": "778458b8b5c32e471ae9",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "5/5/9/12",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">chevy EV Onboarding</h2>"
+    },
+    {
+     "id": "0c9ceb660483164fa07b",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "5/12/10/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">We're creating a seamless and engaging experience that helps new EV owners get the most out of their vehicles. We want them to not only understand all the capabilities of their new EV but also feel the everyday joy of driving it. </p><pre><code>Role: Creative Director </code></pre>"
+    }
+   ]
+  },
+  {
+   "id": "66c6812bfbbd9e6686775479",
+   "theme": "light",
+   "height": "small",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 7,
+    "d": 19
+   },
+   "blocks": [
+    {
+     "id": "4eb9584a9d64d96e2db0",
+     "m": "1/2/8/10",
+     "mz": 2,
+     "d": "1/4/18/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "e50c65e4-a246-44dc-86bd-a4f858d68241",
+      "ar": 1.7777777777777777,
+      "dur": 27.093733,
+      "audio": "aac"
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  },
+  {
+   "id": "66c6812bfbbd9e668677547a",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "three-four-vertical",
+     "scrollAnimation": "site-default",
+     "gutter": 50,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/3e3ac0e0-1402-4c73-a506-672de2120fa9/Onboarding-SEV-1.png",
+      "dims": "2064x2030",
+      "focal": "0.5,0.5",
+      "alt": "Onboarding-SEV-1.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b46e7b6e-3fb2-4275-8a1e-89c6a051cb5c/Onboarding-SEV-2.png",
+      "dims": "2064x2030",
+      "focal": "0.5,0.5",
+      "alt": "Onboarding-SEV-2.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b931a48c-60b0-4bd1-aa9c-8fee555bcaec/Onboarding-SEV-3.png",
+      "dims": "2064x2030",
+      "focal": "0.5,0.5",
+      "alt": "Onboarding-SEV-3.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/46365e2e-5757-40c3-bae9-6f380f448901/Onboarding-SEV-4.png",
+      "dims": "2064x2030",
+      "focal": "0.5,0.5",
+      "alt": "Onboarding-SEV-4.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"66c6812bfbbd9e668677547a\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"66c6812bfbbd9e668677547a\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"three-four-vertical\" data-columns=\"2\" data-gutter=\"50\" data-props='{ \"aspectRatio\": \"three-four-vertical\", \"scrollAnimation\": \"site-default\", \"gutter\": 50, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/3e3ac0e0-1402-4c73-a506-672de2120fa9/Onboarding-SEV-1.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/3e3ac0e0-1402-4c73-a506"
+  },
+  {
+   "id": "66c6812bfbbd9e668677547e",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "7caee30de0fba853a013",
+     "m": "2/2/9/10",
+     "mz": 2,
+     "d": "1/4/18/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "f5e1c344-739f-46ed-a30d-d4864b17a582",
+      "ar": 1.7777777777777777,
+      "dur": 45.412033,
+      "audio": "aac"
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  },
+  {
+   "id": "66c6ad0b74962e72c7df219b",
+   "theme": "dark-bold",
+   "height": "medium",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    30.0
+   ],
+   "rows": {
+    "m": 36,
+    "d": 20
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1724182799319_59803",
+     "m": "1/2/3/10",
+     "mz": 5,
+     "d": "1/5/3/10",
+     "dz": 5,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h4 style=\"white-space:pre-wrap;\">Silverado EV: Owner How-To Videos</h4>"
+    },
+    {
+     "id": "yui_3_17_2_1_1724182799319_73794",
+     "m": "3/2/7/10",
+     "mz": 6,
+     "d": "1/10/3/23",
+     "dz": 6,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"\" style=\"white-space:pre-wrap;\">Working with a tight budget and a quick turnaround, we produced a series of videos for new Silverado EV owners, helping them quickly get acquainted with their vehicle and its exciting new features.</p>"
+    },
+    {
+     "id": "ad50da13fcaa465c9944",
+     "m": "8/2/16/10",
+     "mz": 4,
+     "d": "5/5/13/14",
+     "dz": 4,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "1001440345",
+      "h": null
+     },
+     "arCss": null
+    },
+    {
+     "id": "yui_3_17_2_1_1724182799319_48375",
+     "m": "15/2/22/10",
+     "mz": 1,
+     "d": "13/5/21/14",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "1001440373",
+      "h": null
+     },
+     "arCss": null
+    },
+    {
+     "id": "4d96fada18ca050d1f4f",
+     "m": "22/2/30/10",
+     "mz": 2,
+     "d": "13/14/21/23",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "1001440424",
+      "h": null
+     },
+     "arCss": null
+    },
+    {
+     "id": "d03b845d436ce04f13c1",
+     "m": "29/2/37/10",
+     "mz": 3,
+     "d": "5/14/13/23",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "1001440405",
+      "h": null
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "66c68441acf207103dfc234d",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 56,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(56vmax / 10); padding-bottom: calc(56vmax / 10);",
+   "style": "min-height: 56vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 6,
+    "d": 14
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1724182799319_12996",
+     "m": "1/2/7/10",
+     "mz": 1,
+     "d": "1/5/15/23",
+     "dz": 1,
+     "mj": "center",
+     "dj": "center",
+     "type": "image",
+     "img": {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1dc669d8-3f34-44fe-a816-e65177bbcb33/Day+of+delivery.png",
+      "alt": "",
+      "dims": "6000x3375",
+      "focal": "0.5,0.5"
+     },
+     "fit": "cover",
+     "position": "center"
+    }
+   ]
+  },
+  {
+   "id": "66c683a45ca11d048dd7d78f",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 19,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(19vmax / 10); padding-bottom: calc(19vmax / 10);",
+   "style": "min-height: 19vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 7,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1724182799319_95320",
+     "m": "1/2/3/10",
+     "mz": 1,
+     "d": "2/11/3/17",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h4 style=\"text-align:center;white-space:pre-wrap;\">Onboarding Ecosystem </h4>"
+    },
+    {
+     "id": "923cc9ee2d90b08ac548",
+     "m": "3/2/8/10",
+     "mz": 0,
+     "d": "3/2/18/26",
+     "dz": 0,
+     "mj": "center",
+     "dj": "center",
+     "type": "image",
+     "img": {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/70609500-df90-440e-b6fe-bf94d66f5f71/Ecosystem.png",
+      "alt": "",
+      "dims": "4664x1900",
+      "focal": "0.5,0.5"
+     },
+     "fit": "contain",
+     "position": "left",
+     "href": "/work/bolt-ev-academy"
+    }
+   ]
+  }
+ ]
+}

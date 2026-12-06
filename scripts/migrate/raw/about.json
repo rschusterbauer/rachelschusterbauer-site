@@ -1,0 +1,201 @@
+{
+ "file": "about.html",
+ "title": "About \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": null,
+ "sections": [
+  {
+   "id": "667c371fc8fcac33c6192e13",
+   "theme": "dark",
+   "height": "small",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "page",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 9,
+    "d": 8
+   },
+   "blocks": [
+    {
+     "id": "5ed8ac7bb4f2b2fe8f3c",
+     "m": "3/2/6/10",
+     "mz": 1,
+     "d": "1/2/7/23",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h1 style=\"white-space:pre-wrap;\">Rachel<br>Schusterbauer</h1>"
+    },
+    {
+     "id": "yui_3_17_2_1_1724153526426_87863",
+     "m": "6/2/9/7",
+     "mz": 2,
+     "d": "7/2/9/7",
+     "dz": 2,
+     "mj": "center",
+     "dj": "flex-start",
+     "type": "button",
+     "href": "mailto:me@rachelschusterbauer.com?",
+     "text": "Let's Chat",
+     "cls": "sqs-button-element--primary"
+    }
+   ]
+  },
+  {
+   "id": "66c48a2a556bc43fb626c370",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "page",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 3,
+    "d": 2
+   },
+   "blocks": [
+    {
+     "id": "5defa410439ce3df4a4e",
+     "m": "1/1/4/11",
+     "mz": 0,
+     "d": "1/1/3/27",
+     "dz": 0,
+     "mj": "center",
+     "dj": "center",
+     "type": "scrolling",
+     "raw": "<div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-marquee marquee-block sqs-background-enabled\" data-block-css=\"[\"https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.scrolling/d97cab7a-dca9-4fbb-9513-cb7467ba39b1_859/website.components.scrolling.styles.css\"]\" data-block-scripts=\"[\"https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.scrolling/d97cab7a-dca9-4fbb-9513-cb7467ba39b1_859/website.components.scrolling.visitor.js\"]\" data-block-type=\"1337\" data-definition-name=\"website.components.scrolling\" data-sqsp-block=\"scrolling\" data-website-component-id=\"5defa410439ce3df4a4e\" id=\"block-5defa410439ce3df4a4e\"><div class=\"sqs-block-content\"> <div class=\"Marquee\" data-marquee-items=\"[{\"text\":\"UX & UI\",\"id\":\"e2b58e06-1782-4dbf-94db-069968e15f1f\"},{\"text\":\"\u204e\",\"id\":\"9f48cb52-1da0-4dca-8602-1a61769e936b\"},{\"text\":\"BRAND EXPERIENCE\",\"id\":\"5ab9eebb-137a-472e-8f90-8c0957da3cd5\"},{\"text\":\"\u204e\",\"id\":\"71722b32-36ce-46f9-b37d-9fa8b16fe3d6\"},{\"text\":\"CREATIVE DIRECTION\",\"id\":\"2c0fc33f-a960-4f85-9dc4-e3d67aca7bc0\"},{\"text\":\"\u204e\",\"id\":\"1ff7cec5-1b17-4c51-8a19-d7b17077246e\"},{\"text\":\"INTERACTION DESIGN\",\"id\":\"293e853d-a7ca-4199-a051-8c74edfb3869\"},{\"text\":\"\u204e\",\"id\":\"1670f226-9073-4bbe-8a82-67b991526527\"}]\" data-link-to=\"\" data-new-window=\"false\" data-text-style=\"paragraph-1\" data-container-styles=\"{\"backgroundEnabled\":true,\"borderRadii\":{\"topLeft\":{\"unit\":\"px\",\"value\":0.0},\"topRight\":{\"unit\":\"px\",\"value\":0.0},\"bottomLeft\":{\"unit\":\"px\",\"value\":0.0},\"bottomRight\":{\"unit\":\"px\",\"value\":0.0}},\"padding\":{\"top\":{\"unit\":\"%\",\"value\":1.0},\"right\":{\"unit\":\"%\",\"value\":0.0},\"bottom\":{\"unit\":\"%\",\"value\":1.0},\"left\":{\"unit\":\"%\",\"value\":0.0}},\"stretchedToFill\":false,\"backgroundColor\":{\"type\":\"CUSTOM_COLOR\",\"customColor\":{\"hslaValue\":{\"hue\":79.29,\"saturation\":0.88,\"lightness\":0.5,\"alpha\":1.0},\"userFormat\":\"hex\"}},\"stroke\":{\"style\":\"none\",\"color\":{\"type\":\"THEME_COLOR\"},\"thickness\":{\"unit\":\"px\",\"value\":6.0},\"dashLength\":{\"unit\":\"px\",\"value\":5.0},\"gapLength\":{\"unit\":\"px\",\"value\":15.0},\"linecap\":\"square\"},\"blendMode\":\"normal\",\"blur\":{\"enabled\":false,\"filterType\":\"backdrop\",\"blurRadius\":{\"unit\":\"px\",\"value\":15.0}}}\" data-block-id=\"5defa410439ce3df4a4e\" data-animation-speed=\"0.5\" data-animation-direction=\"left\" data-wave-frequency=\"4\" data-wave-intensity=\"0\" data-paused-on-hover=\"false\" data-bpo=\"\" data-breakpoints=\"[{\"id\":\"system_desktop\",\"name\":\"Desktop\"},{\"id\":\"system_mobile\",\"name\":\"Mobile\",\"maxWidth\":\"767px\"}]\"> <div class=\"Marquee-display\"> <div class=\"Marquee-measure\"> <p class=\"Marquee-item Marquee-item--text\" > UX & UI </p> <p class=\"Marquee-item Marquee-item--text\" > \u204e </p> <p class=\"Marquee-item Marquee-item--text\" > BRAND EXPERIENCE </p> <p class=\"Marquee-item Marquee-item--text\" > \u204e </p> <p class=\"Marquee-item Marquee-item--text\" > CREATIVE DIRECTION </p> <p class=\"Marquee-item Marquee-item--text\" > \u204e </p> <p class=\"Marquee-item Marquee-item--text\" > INTERACTION DESI"
+    }
+   ]
+  },
+  {
+   "id": "66c4989b65b8fc69941e3f1c",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "page",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 39,
+    "d": 14
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1724153526426_161413",
+     "m": "1/2/16/10",
+     "mz": 4,
+     "d": "2/4/8/24",
+     "dz": 4,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">I am a multidisciplinary creative leader with over 15 years of experience in graphic design, digital systems, and content creation. My passion lies in blending creativity with strategic thinking, always putting people at the heart of every design decision. I thrive in fast-paced environments, bringing order and structure through thoughtful planning, while continuously prioritizing the user experience as the foundation of my work. From leading cross-functional teams to modernizing workflows with new technologies, I am committed to cultivating innovation and driving impactful results. </p>"
+    },
+    {
+     "id": "yui_3_17_2_1_1724153526426_133740",
+     "m": "17/2/24/10",
+     "mz": 1,
+     "d": "9/4/15/10",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h4 style=\"white-space:pre-wrap;\"><strong>User-Centered Design</strong></h4><p class=\"\" style=\"white-space:pre-wrap;\">Applied a strong analytical mindset and creative vision, combined with a deep understanding of user needs, to craft engaging experiences that resonated with audiences. Ensuring designs were intuitive, accessible, and user focused.</p>"
+    },
+    {
+     "id": "c145617f3c2d81d0ae6c",
+     "m": "25/2/32/10",
+     "mz": 2,
+     "d": "9/11/15/17",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h4 style=\"white-space:pre-wrap;\"><strong>Content Creation</strong></h4><p class=\"\" style=\"white-space:pre-wrap;\">Crafted a tiny talk show with Funny or Die, convinced Rainn Wilson to dance in raining ham, and showcased the Lego Batmobile in all its blocky glory. Delved into real talk with engineers and conjured up a slew of Chevy internet magic.</p>"
+    },
+    {
+     "id": "4ca3eb1452437ffe78bc",
+     "m": "33/2/40/10",
+     "mz": 3,
+     "d": "9/18/15/24",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h4 style=\"white-space:pre-wrap;\"><strong>Creative Leadership</strong></h4><p class=\"\" style=\"white-space:pre-wrap;\">Known for inspiring and energizing others and building a community of creative collaboration. Challenged outdated ideas, united people around shared goals, and drove innovation and growth, to build a forward-thinking and successful team.</p>"
+    }
+   ]
+  },
+  {
+   "id": "66c4963d66689a1983c20c7d",
+   "theme": "white",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "page",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 10,
+    "d": 7
+   },
+   "blocks": [
+    {
+     "id": "dfbe753aed9f6c82f239",
+     "m": "1/2/3/10",
+     "mz": 0,
+     "d": "1/5/3/12",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Contact</h2>"
+    },
+    {
+     "id": "6484c1546e3c04642b16",
+     "m": "3/2/11/10",
+     "mz": 2,
+     "d": "1/11/8/23",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "form",
+     "raw": "<div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-form form-block\" data-block-css=\"[\"https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.form/5ad8316a-58ec-4cd2-92ef-e4db5c6f1cbc_1259/website.components.form.styles.css\"]\" data-block-scripts=\"[\"https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.form/5ad8316a-58ec-4cd2-92ef-e4db5c6f1cbc_1259/website.components.form.visitor.js\"]\" data-block-type=\"1337\" data-definition-name=\"website.components.form\" data-sqsp-block=\"form\" data-website-component-id=\"6484c1546e3c04642b16\" id=\"block-6484c1546e3c04642b16\"><div class=\"sqs-block-content\"> <div class=\"sqs-site-style-form\" > <script type=\"application/json\" id=\"form-context-66c4963d66689a1983c20c7a\" class=\"sqs-form-block-context\"> {\"secureUrl\":\"https://rschusterbauer.squarespace.com\",\"collectionId\":\"667c371fc8fcac33c6192e0d\",\"formFieldFormats\":{\"countries\":[{\"name\":\"Afghanistan\",\"code\":\"AF\",\"phoneCode\":\"+93\"},{\"name\":\"\u00c5land Islands\",\"code\":\"AX\",\"phoneCode\":\"+358\"},{\"name\":\"Albania\",\"code\":\"AL\",\"phoneCode\":\"+355\"},{\"name\":\"Algeria\",\"code\":\"DZ\",\"phoneCode\":\"+213\"},{\"name\":\"American Samoa\",\"code\":\"AS\",\"phoneCode\":\"+1\"},{\"name\":\"Andorra\",\"code\":\"AD\",\"phoneCode\":\"+376\"},{\"name\":\"Angola\",\"code\":\"AO\",\"phoneCode\":\"+244\"},{\"name\":\"Anguilla\",\"code\":\"AI\",\"phoneCode\":\"+1\"},{\"name\":\"Antigua & Barbuda\",\"code\":\"AG\",\"phoneCode\":\"+1\"},{\"name\":\"Argentina\",\"code\":\"AR\",\"phoneCode\":\"+54\"},{\"name\":\"Armenia\",\"code\":\"AM\",\"phoneCode\":\"+374\"},{\"name\":\"Aruba\",\"code\":\"AW\",\"phoneCode\":\"+297\"},{\"name\":\"Ascension Island\",\"code\":\"AC\",\"phoneCode\":\"+247\"},{\"name\":\"Australia\",\"code\":\"AU\",\"phoneCode\":\"+61\"},{\"name\":\"Austria\",\"code\":\"AT\",\"phoneCode\":\"+43\"},{\"name\":\"Azerbaijan\",\"code\":\"AZ\",\"phoneCode\":\"+994\"},{\"name\":\"Bahamas\",\"code\":\"BS\",\"phoneCode\":\"+1\"},{\"name\":\"Bahrain\",\"code\":\"BH\",\"phoneCode\":\"+973\"},{\"name\":\"Bangladesh\",\"code\":\"BD\",\"phoneCode\":\"+880\"},{\"name\":\"Barbados\",\"code\":\"BB\",\"phoneCode\":\"+1\"},{\"name\":\"Belarus\",\"code\":\"BY\",\"phoneCode\":\"+375\"},{\"name\":\"Belgium\",\"code\":\"BE\",\"phoneCode\":\"+32\"},{\"name\":\"Belize\",\"code\":\"BZ\",\"phoneCode\":\"+501\"},{\"name\":\"Benin\",\"code\":\"BJ\",\"phoneCode\":\"+229\"},{\"name\":\"Bermuda\",\"code\":\"BM\",\"phoneCode\":\"+1\"},{\"name\":\"Bhutan\",\"code\":\"BT\",\"phoneCode\":\"+975\"},{\"name\":\"Bolivia\",\"code\":\"BO\",\"phoneCode\":\"+591\"},{\"name\":\"Bosnia & Herzegovina\",\"code\":\"BA\",\"phoneCode\":\"+387\"},{\"name\":\"Botswana\",\"code\":\"BW\",\"phoneCode\":\"+267\"},{\"name\":\"Brazil\",\"code\":\"BR\",\"phoneCode\":\"+55\"},{\"name\":\"British Indian Ocean Territory\",\"code\":\"IO\",\"phoneCode\":\"+246\"},{\"name\":\"British Virgin Islands\",\"code\":\"VG\",\"phoneCode\":\"+1\"},{\"name\":\"Brunei\",\"code\":\"BN\",\"phoneCode\":\"+673\"},{\"name\":\"Bulgaria\",\"code\":\"BG\",\"phoneCode\":\"+359\"},{\"name\":\"Burkina Faso\",\"code\":\"BF\",\"phoneCode\":\"+226\"},{\"name\":\"Burundi\",\"code\":\"BI\",\"phoneCode\":\"+257\"},{\"name\":\"Cambodia\",\"code\":\"KH\",\"phoneCode\":\"+855\"},{\"name\":\"Cameroon\",\"code\":\"CM\",\"phoneCode\":\"+237\"},{\"name\":\"Canada\",\"code\":\"CA\",\"phoneCode\":\"+1\""
+    }
+   ]
+  }
+ ]
+}

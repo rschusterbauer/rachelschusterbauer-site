@@ -1,0 +1,351 @@
+{
+ "file": "work_2019-silverado.html",
+ "title": "All-New Silverado \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667c5ea99c4dd347e2900a0e/1752926027693/2019-silverado-thumb.png?format=1500w",
+ "sections": [
+  {
+   "id": "667c5ea99c4dd347e2900a06",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 60,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/41678c1b-2239-4d0a-aef3-a460f53c557c/19Silv-Masthead.png",
+    "focal": "0.31640625,0.4862219933041463",
+    "size": "1478x700",
+    "effect": null
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background black' data-section-id=\"667c5ea99c4dd347e2900a06\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667c616a207bf5606d30a06b&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719427434075, &quot;updatedOn&quot;: 1719460021024, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719427434075, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;41678c1b-2239-4d0a-aef3-a460f53c557c&quot;, &quot;systemDataVariants&quot;: &quot;1478x700,100w,300w,500w,750w,1000w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;19Silv-Masthead.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.31640625, &quot;y&quot;: 0.4862219933041463, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;bcb8a4&quot;, &quot;topRightAverage&quot;: &quot;c8c7b3&quot;, &quot;bottomLeftAverage&quot;: &quot;3b3f41&quot;, &quot;bottomRightAverage&quot;: &quot;444644&quot;, &quot;centerAverage&quot;: &quot;494740&quot;, &quot;suggestedBgColor&quot;: &quot;797466&quot; }, &quot;urlId&quot;: &quot;nrn3yylh3lwodiyrha8ktusd6a1rar&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/41678c1b-2239-4d0a-aef3-a460f53c557c/19Silv-Masthead.png&quot;, &quot;contentType&quot;: &quot;image/png&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;1478x700&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 60, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customCon"
+  },
+  {
+   "id": "667c5ea99c4dd347e2900a09",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 10
+   },
+   "blocks": [
+    {
+     "id": "6e5ea9342050fb728ff9",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "5/4/9/14",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">2019 Silverado Reveal</h2>"
+    },
+    {
+     "id": "802aa0ba6fd5011f5e96",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "5/14/11/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">We crafted a video-packed reveal website to highlight each trim's unique persona, we enlisted real Chevy Truck drivers to share how they use their vehicles.</p><pre><code>Role: Associate Creative Director\nPost: Union Edit\nCGI: Flavor3D</code></pre>"
+    }
+   ]
+  },
+  {
+   "id": "667c5ea99c4dd347e2900a0c",
+   "theme": "light",
+   "height": "small",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 6,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "514ce461e634cb627e90",
+     "m": "1/2/7/10",
+     "mz": 1,
+     "d": "1/4/18/24",
+     "dz": 1,
+     "mj": "center",
+     "dj": "center",
+     "type": "video",
+     "native": {
+      "id": "8c49316b-025e-438a-a227-2280ea05df23",
+      "ar": 1.7777777777777777,
+      "dur": 54.020633,
+      "audio": "aac"
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  },
+  {
+   "id": "66858cda8fda9b3b7c59f25c",
+   "theme": "",
+   "height": "custom",
+   "customHeight": 0,
+   "vAlign": "middle",
+   "bgMode": "video",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgVideo": {
+    "id": "02f3059b-47b6-4e71-a1de-90e37be93c6f",
+    "filename": "silv-running1.mp4",
+    "filter": 1,
+    "filterStrength": 0,
+    "speed": 1,
+    "provider": "native",
+    "url": null,
+    "ar": 1.7777777777777777
+   },
+   "padding": "padding-top: calc(0vmax / 10); padding-bottom: calc(0vmax / 10);",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 9,
+    "d": 16
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle ' data-section-id=\"66858cda8fda9b3b7c59f25c\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 0, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;video&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 1, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoFallbackContentItemId&quot;: &quot;668595f1b129c21bb6f0f7b1&quot;, &quot;videoFallbackContentItem&quot;: { &quot;id&quot;: &quot;668595f1b129c21bb6f0f7b1&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1720030705586, &quot;updatedOn&quot;: 1720030713138, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1720030705586, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;a8cb19ef-6280-4d50-8646-bb701b46a835&quot;, &quot;systemDataVariants&quot;: &quot;1920x1080,100w,300w,500w,750w,1000w,1500w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;Sequence 01.00_00_33_19.Still001.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.5, &quot;y&quot;: 0.5, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;2d2c20&quot;, &quot;topRightAverage&quot;: &quot;303330&quot;, &quot;bottomLeftAverage&quot;: &quot;967e60&quot;, &quot;bottomRightAverage&quot;: &quot;282a23&quot;, &quot;centerAverage&quot;: &quot;443b30&quot;, &quot;suggestedBgColor&quot;: &quot;625646&quot; }, &quot;urlId&quot;: &quot;n4jh2pdqolod9gdvhsto651qw7rcwa&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https"
+  },
+  {
+   "id": "66858c03a4450b01d5526c12",
+   "theme": "",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    24.0
+   ],
+   "rows": {
+    "m": 23,
+    "d": 27
+   },
+   "blocks": [
+    {
+     "id": "ead111a9d2133e9700af",
+     "m": "1/2/7/10",
+     "mz": 1,
+     "d": "3/2/15/14",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "299497136",
+      "h": "d232ea945a"
+     },
+     "arCss": null
+    },
+    {
+     "id": "3f3006c62da05cf01cbc",
+     "m": "7/2/13/10",
+     "mz": 2,
+     "d": "16/2/28/14",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "304436907",
+      "h": "ce1c0aeabc"
+     },
+     "arCss": null
+    },
+    {
+     "id": "cc0ce00421f58c36c46b",
+     "m": "13/2/18/10",
+     "mz": 2,
+     "d": "3/14/15/26",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "299491938",
+      "h": "d5076a6523"
+     },
+     "arCss": null
+    },
+    {
+     "id": "1c3420fb38f708063b67",
+     "m": "18/2/24/10",
+     "mz": 3,
+     "d": "16/14/28/26",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "304437049",
+      "h": "684869125b"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "667c675e97ae4d0cbc15bd05",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "three-four-vertical",
+     "scrollAnimation": "site-default",
+     "gutter": 30,
+     "numColumns": 3,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/81c3815c-cd77-43c7-9a50-6bfc6f6d2279/GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-8.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-8.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/7ff8e7cd-2fbc-4f06-8f03-1742ed5198ba/GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-5.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-5.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/17c67385-6747-4a8c-bc9c-5ec0a8ccf16e/GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-6.png",
+      "dims": "1920x1080",
+      "focal": "0.42,0.49",
+      "alt": "GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-6.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/aa641ba0-4478-44b5-82b8-6ee17f859952/GWMS2238000H_MY19_SILV_Silverado_Digital_Videos_Durabed_v1_60_ENG-2.png",
+      "dims": "1920x1080",
+      "focal": "0.79,0.49",
+      "alt": "GWMS2238000H_MY19_SILV_Silverado_Digital_Videos_Durabed_v1_60_ENG-2.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4bb47dd2-b90f-4c33-8a5d-2fe1d74f97d8/GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-7.png",
+      "dims": "1920x1080",
+      "focal": "0.49,0.31",
+      "alt": "GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-7.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/14472657-8f76-48f1-9968-49cf728b40e2/GWMS2278000H_MY19_SILV_Silverado_Digital_Videos_Interior_v1_60_ENG-10.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMS2278000H_MY19_SILV_Silverado_Digital_Videos_Interior_v1_60_ENG-10.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"667c675e97ae4d0cbc15bd05\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667c675e97ae4d0cbc15bd05\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"three-four-vertical\" data-columns=\"3\" data-gutter=\"30\" data-props='{ \"aspectRatio\": \"three-four-vertical\", \"scrollAnimation\": \"site-default\", \"gutter\": 30, \"numColumns\": 3, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/81c3815c-cd77-43c7-9a50-6bfc6f6d2279/GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-8.png\" data-image=\"https://images.squarespace-cdn.com/conte"
+  },
+  {
+   "id": "667ce1f25e14a63c2e199006",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 13,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(13vmax / 10); padding-bottom: calc(13vmax / 10);",
+   "style": "min-height: 13vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 2
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"667ce1f25e14a63c2e199006\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 13, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 13vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(13vmax / 10); padding-bottom: calc(13vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-667ce1f2ab3a1e53ea8d2ea2 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(1,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-667ce1f2ab3a1e53ea8d2ea2 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-667ce1f2ab3a1e53ea8d2ea2 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( "
+  }
+ ]
+}

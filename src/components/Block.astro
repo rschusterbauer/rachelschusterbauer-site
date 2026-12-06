@@ -1,0 +1,83 @@
+---
+import type {Block} from '../lib/types'
+import Img from './Img.astro'
+import Vimeo from './Vimeo.astro'
+import Marquee from './Marquee.astro'
+
+interface Props {
+  block: Block
+  eager?: boolean
+}
+const {block: b, eager = false} = Astro.props
+
+const area = (a: number[] | null) => (a ? a.join(' / ') : 'auto')
+const style = [
+  `--area-m: ${area(b.mobile ?? b.desktop)}`,
+  `--area-d: ${area(b.desktop ?? b.mobile)}`,
+  `--z-m: ${b.z.mobile}`,
+  `--z-d: ${b.z.desktop}`,
+  `--justify-m: ${b.justify.mobile}`,
+  `--justify-d: ${b.justify.desktop}`,
+].join('; ')
+
+// Squarespace "large" paragraphs.
+const html = b.type === 'text' ? b.html.replace(/class="sqsrte-large"/g, 'class="text-large"').replace(/class="sqsrte-small"/g, 'class="text-small"') : ''
+// Desktop columns 2–25 are content; size images for their share of the width.
+const span = b.desktop ? b.desktop[3] - b.desktop[1] : 24
+const sizes = `(min-width: 768px) ${Math.min(100, Math.round((span / 24) * 92))}vw, 88vw`
+---
+
+<div class="fe-block" style={style}>
+  {
+    b.type === 'text' && (
+      <div class="text-block">
+        <div class="text-block__content" set:html={html} />
+      </div>
+    )
+  }
+
+  {
+    b.type === 'button' && (
+      <div class="button-block">
+        <a class="button" href={b.href}>
+          {b.text}
+        </a>
+      </div>
+    )
+  }
+
+  {
+    b.type === 'image' && (
+      <div class:list={['image-block', `image-block--${b.fit}`, `pos-${b.position}`]}>
+        {b.href ? (
+          <a href={b.href}>
+            <Img image={b.image} sizes={sizes} eager={eager} />
+          </a>
+        ) : (
+          <Img image={b.image} sizes={sizes} eager={eager} />
+        )}
+      </div>
+    )
+  }
+
+  {
+    b.type === 'video' && (
+      <div class="video-block">
+        <div class="video-block__frame" style={`--ratio: ${b.ratio}`}>
+          <video src={b.src} poster={b.poster} muted loop playsinline preload="none" data-autoplay aria-hidden="true" />
+        </div>
+      </div>
+    )
+  }
+
+  {
+    b.type === 'vimeo' && (
+      <div class="video-block video-block--vimeo">
+        <Vimeo id={b.vimeoId} hash={b.hash} title={b.title} ratio={b.ratio} thumb={b.thumb} sizes={sizes} />
+      </div>
+    )
+  }
+
+  {b.type === 'marquee' && <Marquee items={b.items} speed={b.speed} />}
+
+</div>

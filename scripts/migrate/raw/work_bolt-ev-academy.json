@@ -1,0 +1,328 @@
+{
+ "file": "work_bolt-ev-academy.html",
+ "title": "Bolt EV Academy \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667af089f5fe704ca3349b03/1719420538792/Bolt_EV_Academy_v1.gif?format=1500w",
+ "sections": [
+  {
+   "id": "667af089f5fe704ca3349afd",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 60,
+   "vAlign": "middle",
+   "bgMode": "video",
+   "overlay": 0.23,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgVideo": {
+    "id": "484978bd-92d8-49a2-b4db-051641190b1c",
+    "filename": "Bolt Academy Masthead.mp4",
+    "filter": 6,
+    "filterStrength": 77,
+    "speed": 1,
+    "provider": "native",
+    "url": null,
+    "ar": 1.7777777777777777
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle black' data-section-id=\"667af089f5fe704ca3349afd\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.23, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 60, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;black&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;video&quot;, &quot;imageEffect&quot;: &quot;none&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 1, &quot;filter&quot;: 6, &quot;filterStrength&quot;: 77, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;native&quot;, &quot;nativeVideoContentItem&quot;: { &quot;id&quot;: &quot;66c3fcbc78b0596da84b994c&quot;, &quot;recordType&quot;: 61, &quot;addedOn&quot;: 1724120252322, &quot;updatedOn&quot;: 1724120252322, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;484978bd-92d8-49a2-b4db-051641190b1c&quot;, &quot;systemDataVariants&quot;: &quot;1920:1080,640:360&quot;, &quot;systemDataSourceType&quot;: &quot;mp4&quot;, &quot;filename&quot;: &quot;Bolt Academy Masthead.mp4&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 1, &quot;contentType&quot;: &quot;video/mp4&quot;, &quot;structuredContent&quot;: { &quot;_type&quot;: &quot;SqspHostedVideo&quot;, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/484978bd-92d8-49a2-b4db-051641190b1c/{variant}&quot;, &quot;alexandriaLibraryId&quot;: &quot;667af06da1c9800569662e9b&quot;, &quot;aspectRatio&quot;: 1.7777777777777777, &quot;durationSeconds&quot;: 8.1081 }, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/484978bd-92d8-49a2-b"
+  },
+  {
+   "id": "667af089f5fe704ca3349b00",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 17,
+    "d": 12
+   },
+   "blocks": [
+    {
+     "id": "0efeaf9bc227d5329d3c",
+     "m": "3/2/5/10",
+     "mz": 0,
+     "d": "4/4/8/13",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Bolt EV Academy</h2>"
+    },
+    {
+     "id": "d61e37416c2a87a0ff52",
+     "m": "5/2/18/10",
+     "mz": 1,
+     "d": "4/14/13/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">Produced a video series to debunk the myth that driving an EV is difficult, showcasing the incredible build quality and features our design and engineering teams put into every vehicle. Achieved this with a small budget, tight turnaround, and a vehicle limited to 5 mph.</p><p class=\"\" style=\"white-space:pre-wrap;\">Role: Creative Director <br>Director: Anthony Garth <br>Production: We The People</p><p class=\"\" data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"></p><p class=\"\" data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"></p>"
+    }
+   ]
+  },
+  {
+   "id": "667c33b2dcf8071e449d2cd9",
+   "theme": "",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "scrollAnimation": "site-default",
+     "gutter": 23,
+     "rowHeight": 219,
+     "width": "full-bleed",
+     "lightboxEnabled": false
+    },
+    "kind": "strips",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c0039fc-74c9-4894-82e8-3b4829d34ec5/Bolt-Academy-Hero-Still_v2.jpg",
+      "dims": "1654x943",
+      "focal": "0.5,0.5",
+      "alt": "Bolt-Academy-Hero-Still_v2.jpg",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle ' data-section-id=\"667c33b2dcf8071e449d2cd9\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionTheme&quot;: &quot;&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Strips --> <div class=\"gallery-strips gallery-strips--layout-strips\" data-controller=\"GalleryStrips\" data-section-id=\"667c33b2dcf8071e449d2cd9\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"full-bleed\" data-props='{ \"scrollAnimation\": \"site-default\", \"gutter\": 23, \"rowHeight\": 219, \"width\": \"full-bleed\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-strips\" > <div class=\"gallery-strips-wrapper\"> <figure class=\"gallery-strips-item\"> <div class=\"gallery-strips-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c0039fc-74c9-4894-82e8-3b4829d34ec5/Bolt-Academy-Hero-Still_v2.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c0039fc-74c9-4894-82e8-3b4829d34ec5/Bolt-Academy-Hero-Still_v2.jpg\" data-image-dimensions=\"1654x943\" data-image"
+  },
+  {
+   "id": "667af089f5fe704ca3349b01",
+   "theme": null,
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "scrollAnimation": "fade-up",
+     "gutter": 30,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "masonry",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b1e5b4cb-7990-4853-b82e-cc54042944ca/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/469db42d-1220-4b53-a7f4-db074b8b57da/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-4.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-4.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c04a14a1-7f3f-42fd-b7f7-9852b69f8d8c/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-3.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-3.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/26b082bf-0935-40c5-98fe-97528800dabd/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-2.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-2.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle ' data-section-id=\"667af089f5fe704ca3349b01\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Masonry --><div class=\"gallery-masonry\" data-controller=\"GalleryMasonry\" data-section-id=\"667af089f5fe704ca3349b01\" data-animation=\"fade-up\" data-lightbox=\"\" data-width=\"inset\" data-props='{ \"scrollAnimation\": \"fade-up\", \"gutter\": 30, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-masonry\" > <div class=\"gallery-masonry-wrapper\"> <figure class=\"gallery-masonry-item\"> <div class=\"gallery-masonry-item-wrapper\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b1e5b4cb-7990-4853-b82e-cc54042944ca/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b1e5b4cb-7990-4853-b82e-cc54042944ca/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png\" data-image-dimensions=\"1920x1080\" data-image-focal-point=\"0.5,0.5\" alt=\"GWMA0030000H_NoS"
+  },
+  {
+   "id": "667c343d32c8190d3cfb89d1",
+   "theme": "dark",
+   "height": "medium",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    24.0
+   ],
+   "rows": {
+    "m": 41,
+    "d": 35
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1719332978297_20295",
+     "m": "1/2/9/10",
+     "mz": 1,
+     "d": "1/5/18/23",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "534133535",
+      "h": "b5ef1d3183"
+     },
+     "arCss": null
+    },
+    {
+     "id": "yui_3_17_2_1_1719332978297_27220",
+     "m": "9/2/17/10",
+     "mz": 2,
+     "d": "18/5/27/14",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "534133267",
+      "h": "12a8c00ada"
+     },
+     "arCss": null
+    },
+    {
+     "id": "667c343d4943a4c6d25695be",
+     "m": "17/2/18/10",
+     "mz": 0,
+     "d": "1/2/2/26",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"\" style=\"white-space:pre-wrap;\">&nbsp;</p>"
+    },
+    {
+     "id": "7a845e0f99157e39b421",
+     "m": "18/2/26/10",
+     "mz": 3,
+     "d": "27/5/36/14",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "534133889",
+      "h": "edb75b6724"
+     },
+     "arCss": null
+    },
+    {
+     "id": "eed89a20fe0a41bfc4f3",
+     "m": "26/2/34/10",
+     "mz": 3,
+     "d": "18/14/28/23",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "534133671",
+      "h": "2ab540eac5"
+     },
+     "arCss": null
+    },
+    {
+     "id": "690ee4afaba5c0baad80",
+     "m": "34/2/42/10",
+     "mz": 4,
+     "d": "27/14/36/23",
+     "dz": 4,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "534134637",
+      "h": "8b3e7de440"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "6684a1866b46ff40013417b4",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"6684a1866b46ff40013417b4\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-6684a186bfd6123311320469 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-6684a186bfd6123311320469 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-6684a186bfd6123311320469 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var("
+  }
+ ]
+}

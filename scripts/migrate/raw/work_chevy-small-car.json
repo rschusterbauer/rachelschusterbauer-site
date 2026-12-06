@@ -1,0 +1,453 @@
+{
+ "file": "work_chevy-small-car.html",
+ "title": "Chevy Small Car \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667c4e9370266d38108462e7/1719426610443/small-car4.gif?format=1500w",
+ "sections": [
+  {
+   "id": "667c4e9370266d38108462df",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 60,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.36,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77e46d41-3257-4e14-bb85-e9da3f84e3e5/small-car-masthead-3.png",
+    "focal": "0.5,0.5",
+    "size": "3750x1776",
+    "effect": null
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background black' data-section-id=\"667c4e9370266d38108462df\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667c4fb739bc2400b638d1ac&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719422903351, &quot;updatedOn&quot;: 1719422903416, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719422903351, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;77e46d41-3257-4e14-bb85-e9da3f84e3e5&quot;, &quot;systemDataVariants&quot;: &quot;3750x1776,100w,300w,500w,750w,1000w,1500w,2500w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;small-car-masthead-3.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.5, &quot;y&quot;: 0.5, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;68c3de&quot;, &quot;topRightAverage&quot;: &quot;fea995&quot;, &quot;bottomLeftAverage&quot;: &quot;838eaf&quot;, &quot;bottomRightAverage&quot;: &quot;e6a293&quot;, &quot;centerAverage&quot;: &quot;8e97a5&quot;, &quot;suggestedBgColor&quot;: &quot;878b91&quot; }, &quot;urlId&quot;: &quot;uew9rzvrl785q4y6voqfty0qa3ah6t&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77e46d41-3257-4e14-bb85-e9da3f84e3e5/small-car-masthead-3.png&quot;, &quot;contentType&quot;: &quot;image/png&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;3750x1776&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.36, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 60, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customC"
+  },
+  {
+   "id": "667c4e9370266d38108462e2",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 11
+   },
+   "blocks": [
+    {
+     "id": "f6a8ba4369e5bd3e0c21",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "4/5/8/12",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Small Cars, Big Fun</h2>"
+    },
+    {
+     "id": "fec53bbbf2c125bfac36",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "4/13/10/23",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">We teamed up with Funny or Die and comedian Al Madrigal to create a tiny talk show and partnered with the amazing folks at Wildlife to create an interactive microsite.</p><pre><code>Role: Associate Creative Director\nMicrosite partner: Wildlife\nVideo production partner: Funny or Die</code></pre>"
+    }
+   ]
+  },
+  {
+   "id": "66c4ec700d71d350eed5a726",
+   "theme": "bright-inverse",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"bright-inverse\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle bright-inverse' data-section-id=\"66c4ec700d71d350eed5a726\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;bright-inverse&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4ec700d71d350eed5a725 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4ec700d71d350eed5a725 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4ec700d71d350eed5a725 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --c"
+  },
+  {
+   "id": "667c564edd588a1f680ad235",
+   "theme": "bright-inverse",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "three-four-vertical",
+     "scrollAnimation": "site-default",
+     "gutter": 50,
+     "numColumns": 3,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/578067de-8b17-4848-8305-962f8d4d1988/Chevy_SmallTalkSpark_318_WEB_ProResHQ-5.png",
+      "dims": "1920x1080",
+      "focal": "0.39,0.46",
+      "alt": "Chevy_SmallTalkSpark_318_WEB_ProResHQ-5.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/37fed4e7-a7a6-4b0c-99c6-200afe59d0d9/Chevy_SmallTalkSonic_358_WEB_ProResHQ-3.png",
+      "dims": "1920x1080",
+      "focal": "0.46,0.49",
+      "alt": "Chevy_SmallTalkSonic_358_WEB_ProResHQ-3.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/fd80dffc-36b0-41c7-acc0-b50f9d5fa714/Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-6.png",
+      "dims": "1920x1080",
+      "focal": "0.6,0.5",
+      "alt": "Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-6.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/436b9105-0862-4965-83c3-3501fdf73c2f/Chevy_SmallTalkSonic_358_WEB_ProResHQ-2.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "Chevy_SmallTalkSonic_358_WEB_ProResHQ-2.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1eab522e-e245-46a3-9043-875c0dc7aafd/Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-7.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-7.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/e41d3125-1c2c-4335-972d-69690f8b7b15/Chevy_SmallTalkSpark_318_WEB_ProResHQ-4.png",
+      "dims": "1920x1080",
+      "focal": "0.5,0.5",
+      "alt": "Chevy_SmallTalkSpark_318_WEB_ProResHQ-4.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"bright-inverse\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle bright-inverse' data-section-id=\"667c564edd588a1f680ad235\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;bright-inverse&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667c564edd588a1f680ad235\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"three-four-vertical\" data-columns=\"3\" data-gutter=\"50\" data-props='{ \"aspectRatio\": \"three-four-vertical\", \"scrollAnimation\": \"site-default\", \"gutter\": 50, \"numColumns\": 3, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/578067de-8b17-4848-8305-962f8d4d1988/Chevy_SmallTalkSpark_318_WEB_ProResHQ-5.png\" data-image=\"https://images.squarespace-cdn.com/content/v"
+  },
+  {
+   "id": "66c4ec625c058545045b2f0a",
+   "theme": "bright-inverse",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"bright-inverse\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle bright-inverse' data-section-id=\"66c4ec625c058545045b2f0a\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;bright-inverse&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4ec625c058545045b2f09 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4ec625c058545045b2f09 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4ec625c058545045b2f09 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --c"
+  },
+  {
+   "id": "667c4e9370266d38108462e5",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 0,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(0vmax / 10); padding-bottom: calc(0vmax / 10);",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 20
+   },
+   "blocks": [
+    {
+     "id": "01e0b159afd362b8429b",
+     "m": "1/1/8/11",
+     "mz": 1,
+     "d": "4/4/21/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250142761",
+      "h": "9e8324c185"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "667c5797b15f8d4ff09c1d99",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    35.0,
+    40.0
+   ],
+   "rows": {
+    "m": 19,
+    "d": 14
+   },
+   "blocks": [
+    {
+     "id": "yui_3_17_2_1_1719332978297_57083",
+     "m": "1/2/5/10",
+     "mz": 1,
+     "d": "1/4/8/16",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250141926",
+      "h": "9368b98605"
+     },
+     "arCss": null
+    },
+    {
+     "id": "yui_3_17_2_1_1719332978297_59364",
+     "m": "5/2/9/10",
+     "mz": 2,
+     "d": "9/5/14/13",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250141831",
+      "h": "8dcd1db350"
+     },
+     "arCss": null
+    },
+    {
+     "id": "0578fe677ff9a8acdb6f",
+     "m": "9/2/13/10",
+     "mz": 3,
+     "d": "5/16/10/24",
+     "dz": 3,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250141872",
+      "h": "555bf84d06"
+     },
+     "arCss": null
+    },
+    {
+     "id": "yui_3_17_2_1_1724153526426_323590",
+     "m": "13/2/18/10",
+     "mz": 4,
+     "d": "11/14/15/22",
+     "dz": 4,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h3 style=\"white-space:pre-wrap;\">Small Talk with Al Madrigal</h3><p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">A three-part video series starring tiny cars, surprise special guests, and a healthy dose of dad jokes. Small cars, big fun.</p>"
+    }
+   ]
+  },
+  {
+   "id": "667cbefb0bab656d1cd86e26",
+   "theme": "dark",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "square",
+     "scrollAnimation": "site-default",
+     "gutter": 50,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/911b2952-e64a-4368-96c2-1f74ddc5ce72/Small-car-draw.png",
+      "dims": "1200x1200",
+      "focal": "0.44,0.5",
+      "alt": "Small-car-draw.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/2ee9d592-f4ca-4c23-887d-1ddacd1d08c0/Small-car-quiz.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "Small-car-quiz.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"667cbefb0bab656d1cd86e26\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667cbefb0bab656d1cd86e26\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"square\" data-columns=\"2\" data-gutter=\"50\" data-props='{ \"aspectRatio\": \"square\", \"scrollAnimation\": \"site-default\", \"gutter\": 50, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/911b2952-e64a-4368-96c2-1f74ddc5ce72/Small-car-draw.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/911b2952-e64a-4368-96c2-1f74ddc5ce72/Small-car-draw.pn"
+  },
+  {
+   "id": "667c5cf125493f33e9bc9a43",
+   "theme": "dark",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 10,
+    "d": 19
+   },
+   "blocks": [
+    {
+     "id": "15fa3c33afe7cf23bb2b",
+     "m": "1/2/3/10",
+     "mz": 0,
+     "d": "1/7/3/21",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h3 style=\"text-align:center;white-space:pre-wrap;\">Microsite</h3>"
+    },
+    {
+     "id": "a07d2fc77851723c4fe6",
+     "m": "3/2/11/10",
+     "mz": 2,
+     "d": "3/4/20/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250142769",
+      "h": "a90960d09e"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "6684a0fcdecc705de0feff4e",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"6684a0fcdecc705de0feff4e\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-6684a0fcf364e83e7ec3f56c { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-6684a0fcf364e83e7ec3f56c { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-6684a0fcf364e83e7ec3f56c { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var("
+  }
+ ]
+}

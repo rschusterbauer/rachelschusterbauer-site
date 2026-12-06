@@ -1,0 +1,246 @@
+{
+ "file": "work_chevy-site-redesign.html",
+ "title": "Evolving Chevy Digital\u200b \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/66802e004d743030d7c6a1ad/1752926104915/Redesign-Gif_1.gif?format=1500w",
+ "sections": [
+  {
+   "id": "66802e004d743030d7c6a1a3",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 1,
+   "vAlign": "top",
+   "bgMode": "video",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgVideo": {
+    "id": "b2b704ee-113f-4548-95dd-7d38b65f486c",
+    "filename": "Redesign-Masthead_3.mp4",
+    "filter": 1,
+    "filterStrength": 0,
+    "speed": 1,
+    "provider": "native",
+    "url": null,
+    "ar": 1.7777777777777777
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--top black' data-section-id=\"66802e004d743030d7c6a1a3\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--top&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;black&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;video&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 1, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;native&quot;, &quot;nativeVideoContentItem&quot;: { &quot;id&quot;: &quot;668420d0cbd5e2405319a1f1&quot;, &quot;recordType&quot;: 61, &quot;addedOn&quot;: 1719935184703, &quot;updatedOn&quot;: 1719935184703, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;b2b704ee-113f-4548-95dd-7d38b65f486c&quot;, &quot;systemDataVariants&quot;: &quot;1920:1080,640:360&quot;, &quot;systemDataSourceType&quot;: &quot;mp4&quot;, &quot;filename&quot;: &quot;Redesign-Masthead_3.mp4&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 1, &quot;contentType&quot;: &quot;video/mp4&quot;, &quot;structuredContent&quot;: { &quot;_type&quot;: &quot;SqspHostedVideo&quot;, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;audioCodec&quot;: &quot;aac&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b2b704ee-113f-4548-95dd-7d38b65f486c/{variant}&quot;, &quot;alexandriaLibraryId&quot;: &quot;667af06da1c9800569662e9b&quot;, &quot;aspectRatio&quot;: 1.7777777777777777, &quot;durationSeconds&quot;: 23.5 }, &quot;videoCodec&quot;: &quot;h264&quot;, &quot;audioCodec&quot;: &quot;aac&quot;, &quot;alexandriaUrl&quot;: &quot;https://video.squarespace-cdn.com/content/v1/667af06da1c9800569"
+  },
+  {
+   "id": "66802e004d743030d7c6a1a6",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 9
+   },
+   "blocks": [
+    {
+     "id": "bb47d9734d32f9d2d6ea",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "5/5/10/14",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Evolving Chevy Digital\u200b</h2>"
+    },
+    {
+     "id": "b4dcfd771c590fa2f7b7",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "5/14/10/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">The assignment: to create a transformative experience to reinforce Chevy's voice for the next century. Informed by rigorous testing, industry best practices, comprehensive data analysis and benchmarking. </p><pre><code>Role: Creative Director </code></pre>"
+    }
+   ]
+  },
+  {
+   "id": "66830f121ba0956873e08630",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 16
+   },
+   "blocks": [
+    {
+     "id": "b0c7b8baaef527704038",
+     "m": "1/2/9/10",
+     "mz": 2,
+     "d": "1/4/17/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0",
+      "ar": 1.7777777777777777,
+      "dur": 21.021,
+      "audio": "aac"
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  },
+  {
+   "id": "66831655b2811405b6a64c6b",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "three-four-vertical",
+     "scrollAnimation": "site-default",
+     "gutter": 50,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c4844db0-bed9-4a91-a253-67df2795cc38/img1.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "img1.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/da5e7b95-87c2-46f0-8f25-39c65f4123fd/img3.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "img3.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/d7f1c008-b411-440c-8196-ecbc9f2c150e/img4.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "img4.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/f8827a44-39ed-4e6d-8c6a-849fc381852f/img5.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "img5.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"66831655b2811405b6a64c6b\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"66831655b2811405b6a64c6b\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"three-four-vertical\" data-columns=\"2\" data-gutter=\"50\" data-props='{ \"aspectRatio\": \"three-four-vertical\", \"scrollAnimation\": \"site-default\", \"gutter\": 50, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c4844db0-bed9-4a91-a253-67df2795cc38/img1.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c4844db0-bed9-4a91-a253-67df2795cc3"
+  },
+  {
+   "id": "66844e68a046831d3f96518a",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "42ee6677907ad688020d",
+     "m": "1/2/9/10",
+     "mz": 2,
+     "d": "1/4/18/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "ead2c4fd-c406-40c6-b2a2-3e06d6fa062d",
+      "ar": 1.7777777777777777,
+      "dur": 66.633233,
+      "audio": "aac"
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  }
+ ]
+}

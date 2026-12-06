@@ -1,0 +1,310 @@
+{
+  "slug": "work/chevy-ev-life",
+  "title": "Chevy EV Life",
+  "description": null,
+  "sections": [
+    {
+      "id": "667c778ba20ada40f20f7ae9",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/4cd0ddc4-bolt-work-image-3.jpg",
+          "alt": "",
+          "width": 3357,
+          "height": 1880,
+          "focal": [
+            0.14161212418186273,
+            0.43202700168760544
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c778ba20ada40f20f7aec",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 12
+      },
+      "blocks": [
+        {
+          "id": "e51931c3f864748f795d",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            4,
+            4,
+            8,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Chevy EV Life</h2>"
+        },
+        {
+          "id": "faf277b6af53684ba3c8",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            4,
+            14,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">We've crafted a microsite, created Q&amp;A videos with engineers, and cinemagraphs to fuel excitement for the Bolt EV, debunk myths, and offer straightforward answers to EV questions.</p><pre><code>Role: Associate Creative Director\nMicrosite Partner: Stink Studios\n\"Real Talk\" Production Partner: Former Co</code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "66c4e8a96d289b0e23aba6b5",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c7d43e1267533518d59f7",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 4,
+        "gutter": 30,
+        "aspect": "three-four-vertical",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/27160c12-ev-life-1.webp",
+            "alt": "",
+            "width": 1034,
+            "height": 1378,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/2476558c-ev-life-2.webp",
+            "alt": "",
+            "width": 1034,
+            "height": 1378,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/b76d5abd-ev-life-3.webp",
+            "alt": "",
+            "width": 1034,
+            "height": 1378,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/cba7399b-ev-life-4.webp",
+            "alt": "",
+            "width": 1034,
+            "height": 1378,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4e8e5522641746e99ae1f",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c778ba20ada40f20f7aef",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 6,
+        "d": 18
+      },
+      "blocks": [
+        {
+          "id": "b02fc2af65a0d2738d4e",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "vimeo",
+          "vimeoId": "250138637",
+          "hash": "d8014812fa",
+          "title": "Chevy EV Life Case Study",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250138637.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "667c7c9fa20ada40f211634a",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/b3b6c3f9-bolt-ev-effies-positive-change-final-1.webp",
+          "alt": "",
+          "width": 1280,
+          "height": 720,
+          "focal": [
+            0.8158488437676255,
+            0.3280205012813301
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c83d1cce6b96fdcf679b4",
+      "theme": "bright",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "b1ea39a7b716b920d00d",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250296637",
+          "hash": "c9b81fc2e0",
+          "title": "Chevy EV Life - Site Walk Through",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250296637.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "6684a27b54b14b372d80a105",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 9
+}

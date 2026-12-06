@@ -1,0 +1,324 @@
+{
+ "file": "work_chevy-ev-life.html",
+ "title": "Chevy EV Life \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667c778ba20ada40f20f7af1/1719433243692/Chevy-Life-Thumb2.gif?format=1500w",
+ "sections": [
+  {
+   "id": "667c778ba20ada40f20f7ae9",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 85,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4cd0ddc4-0ea4-4cc0-8ba7-37fec2e6551a/Bolt-Work-Image-3.jpg",
+    "focal": "0.14161212418186273,0.43202700168760544",
+    "size": "3357x1880",
+    "effect": null
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background black' data-section-id=\"667c778ba20ada40f20f7ae9\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667c793d8615ce68818ea7e9&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719433533251, &quot;updatedOn&quot;: 1719461054397, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719433533251, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;4cd0ddc4-0ea4-4cc0-8ba7-37fec2e6551a&quot;, &quot;systemDataVariants&quot;: &quot;3357x1880,100w,300w,500w,750w,1000w,1500w,2500w&quot;, &quot;systemDataSourceType&quot;: &quot;JPG&quot;, &quot;filename&quot;: &quot;Bolt-Work-Image-3.jpg&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.14161212418186273, &quot;y&quot;: 0.43202700168760544, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;8e8387&quot;, &quot;topRightAverage&quot;: &quot;b0afaf&quot;, &quot;bottomLeftAverage&quot;: &quot;9b6353&quot;, &quot;bottomRightAverage&quot;: &quot;776459&quot;, &quot;centerAverage&quot;: &quot;8e9488&quot;, &quot;suggestedBgColor&quot;: &quot;9b8a85&quot; }, &quot;urlId&quot;: &quot;0zozvzwntnobrnpt305vxo33pi7szf&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4cd0ddc4-0ea4-4cc0-8ba7-37fec2e6551a/Bolt-Work-Image-3.jpg&quot;, &quot;contentType&quot;: &quot;image/jpeg&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;3357x1880&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 85, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width"
+  },
+  {
+   "id": "667c778ba20ada40f20f7aec",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 12
+   },
+   "blocks": [
+    {
+     "id": "e51931c3f864748f795d",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "4/4/8/14",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Chevy EV Life</h2>"
+    },
+    {
+     "id": "faf277b6af53684ba3c8",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "4/14/10/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">We've crafted a microsite, created Q&amp;A videos with engineers, and cinemagraphs to fuel excitement for the Bolt EV, debunk myths, and offer straightforward answers to EV questions.</p><pre><code>Role: Associate Creative Director\nMicrosite Partner: Stink Studios\n\"Real Talk\" Production Partner: Former Co</code></pre>"
+    }
+   ]
+  },
+  {
+   "id": "66c4e8a96d289b0e23aba6b5",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"66c4e8a96d289b0e23aba6b5\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4e8a90f6238232ad085bc { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4e8a90f6238232ad085bc { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4e8a90f6238232ad085bc { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var(--s"
+  },
+  {
+   "id": "667c7d43e1267533518d59f7",
+   "theme": "dark",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "three-four-vertical",
+     "scrollAnimation": "site-default",
+     "gutter": 30,
+     "numColumns": 4,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/27160c12-f07b-4342-ba27-d88cdc184cf8/ev-life-1.png",
+      "dims": "1034x1378",
+      "focal": "0.5,0.5",
+      "alt": "ev-life-1.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/2476558c-fb2e-4477-a719-dbf23791281d/EV-life-2.png",
+      "dims": "1034x1378",
+      "focal": "0.5,0.5",
+      "alt": "EV-life-2.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b76d5abd-2bdf-41a1-842d-5f5c67ca75c6/EV-life-3.png",
+      "dims": "1034x1378",
+      "focal": "0.5,0.5",
+      "alt": "EV-life-3.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/cba7399b-e101-405d-ada6-d1a3628d98ed/EV-life-4.png",
+      "dims": "1034x1378",
+      "focal": "0.5,0.5",
+      "alt": "EV-life-4.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"667c7d43e1267533518d59f7\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667c7d43e1267533518d59f7\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"three-four-vertical\" data-columns=\"4\" data-gutter=\"30\" data-props='{ \"aspectRatio\": \"three-four-vertical\", \"scrollAnimation\": \"site-default\", \"gutter\": 30, \"numColumns\": 4, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/27160c12-f07b-4342-ba27-d88cdc184cf8/ev-life-1.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/27160c12-f07b-4342-ba27-d88cdc184"
+  },
+  {
+   "id": "66c4e8e5522641746e99ae1f",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"66c4e8e5522641746e99ae1f\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4e8e5522641746e99ae1e { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4e8e5522641746e99ae1e { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4e8e5522641746e99ae1e { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var(--s"
+  },
+  {
+   "id": "667c778ba20ada40f20f7aef",
+   "theme": "light",
+   "height": "small",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 6,
+    "d": 18
+   },
+   "blocks": [
+    {
+     "id": "b02fc2af65a0d2738d4e",
+     "m": "1/2/7/10",
+     "mz": 1,
+     "d": "1/4/18/24",
+     "dz": 1,
+     "mj": "center",
+     "dj": "center",
+     "type": "video",
+     "vimeo": {
+      "id": "250138637",
+      "h": "d8014812fa"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "667c7c9fa20ada40f211634a",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 11,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b3b6c3f9-db91-4dc6-8367-97cf4f7d29a0/Bolt+EV+Effies+-+Positive+Change+-+FINAL-1.png",
+    "focal": "0.8158488437676255,0.3280205012813301",
+    "size": "1280x720",
+    "effect": null
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background black' data-section-id=\"667c7c9fa20ada40f211634a\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667c7d097f1b963341a32500&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719434505623, &quot;updatedOn&quot;: 1719461170972, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719434505623, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;b3b6c3f9-db91-4dc6-8367-97cf4f7d29a0&quot;, &quot;systemDataVariants&quot;: &quot;1280x720,100w,300w,500w,750w,1000w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;Bolt EV Effies - Positive Change - FINAL-1.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.8158488437676255, &quot;y&quot;: 0.3280205012813301, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;a89d99&quot;, &quot;topRightAverage&quot;: &quot;b0a18b&quot;, &quot;bottomLeftAverage&quot;: &quot;383135&quot;, &quot;bottomRightAverage&quot;: &quot;766c6b&quot;, &quot;centerAverage&quot;: &quot;797d8d&quot;, &quot;suggestedBgColor&quot;: &quot;868182&quot; }, &quot;urlId&quot;: &quot;oz9rv32xx9molrmfgl38sn22am2zyg&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b3b6c3f9-db91-4dc6-8367-97cf4f7d29a0/Bolt+EV+Effies+-+Positive+Change+-+FINAL-1.png&quot;, &quot;contentType&quot;: &quot;image/png&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;1280x720&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 11, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;conten"
+  },
+  {
+   "id": "667c83d1cce6b96fdcf679b4",
+   "theme": "bright",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "b1ea39a7b716b920d00d",
+     "m": "1/2/9/10",
+     "mz": 2,
+     "d": "1/4/18/24",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250296637",
+      "h": "c9b81fc2e0"
+     },
+     "arCss": null
+    }
+   ]
+  },
+  {
+   "id": "6684a27b54b14b372d80a105",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"6684a27b54b14b372d80a105\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-6684a27b4f2998228dbba4e3 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-6684a27b4f2998228dbba4e3 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-6684a27b4f2998228dbba4e3 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var("
+  }
+ ]
+}
