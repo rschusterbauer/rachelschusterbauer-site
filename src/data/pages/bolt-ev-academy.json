@@ -1,0 +1,396 @@
+{
+  "slug": "work/bolt-ev-academy",
+  "title": "Bolt EV Academy",
+  "description": null,
+  "sections": [
+    {
+      "id": "667af089f5fe704ca3349afd",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/bolt-academy-masthead.mp4",
+        "poster": "/media/video/bolt-academy-masthead.jpg",
+        "opacity": 0.77,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": []
+    },
+    {
+      "id": "667af089f5fe704ca3349b00",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 17,
+        "d": 12
+      },
+      "blocks": [
+        {
+          "id": "0efeaf9bc227d5329d3c",
+          "mobile": [
+            3,
+            2,
+            5,
+            10
+          ],
+          "desktop": [
+            4,
+            4,
+            8,
+            13
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Bolt EV Academy</h2>"
+        },
+        {
+          "id": "d61e37416c2a87a0ff52",
+          "mobile": [
+            5,
+            2,
+            18,
+            10
+          ],
+          "desktop": [
+            4,
+            14,
+            13,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">Produced a video series to debunk the myth that driving an EV is difficult, showcasing the incredible build quality and features our design and engineering teams put into every vehicle. Achieved this with a small budget, tight turnaround, and a vehicle limited to 5 mph.</p><p>Role: Creative Director <br>Director: Anthony Garth <br>Production: We The People</p><p data-rte-preserve-empty=\"true\"></p><p data-rte-preserve-empty=\"true\"></p>"
+        }
+      ]
+    },
+    {
+      "id": "667c33b2dcf8071e449d2cd9",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "strips",
+        "columns": 2,
+        "gutter": 23,
+        "aspect": "square",
+        "width": "full-bleed",
+        "rowHeight": 219,
+        "images": [
+          {
+            "src": "media/4c0039fc-bolt-academy-hero-still-v2.jpg",
+            "alt": "",
+            "width": 1654,
+            "height": 943,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667af089f5fe704ca3349b01",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "masonry",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/b1e5b4cb-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/469db42d-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/c04a14a1-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/26b082bf-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c343d32c8190d3cfb89d1",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 41,
+        "d": 35
+      },
+      "gap": {
+        "row": 11,
+        "column": 24
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1719332978297_20295",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            5,
+            18,
+            23
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "534133535",
+          "hash": "b5ef1d3183",
+          "title": "Bolt EV Academy: Install Home Charger",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-534133535.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "yui_3_17_2_1_1719332978297_27220",
+          "mobile": [
+            9,
+            2,
+            17,
+            10
+          ],
+          "desktop": [
+            18,
+            5,
+            27,
+            14
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "534133267",
+          "hash": "12a8c00ada",
+          "title": "Bolt EV Academy: Charging Types",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-534133267.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "667c343d4943a4c6d25695be",
+          "mobile": [
+            17,
+            2,
+            18,
+            10
+          ],
+          "desktop": [
+            1,
+            2,
+            2,
+            26
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p> </p>"
+        },
+        {
+          "id": "7a845e0f99157e39b421",
+          "mobile": [
+            18,
+            2,
+            26,
+            10
+          ],
+          "desktop": [
+            27,
+            5,
+            36,
+            14
+          ],
+          "z": {
+            "mobile": 3,
+            "desktop": 3
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "534133889",
+          "hash": "edb75b6724",
+          "title": "Bolt EV Academy: Road Trip Charging",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-534133889.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "eed89a20fe0a41bfc4f3",
+          "mobile": [
+            26,
+            2,
+            34,
+            10
+          ],
+          "desktop": [
+            18,
+            14,
+            28,
+            23
+          ],
+          "z": {
+            "mobile": 3,
+            "desktop": 3
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "534133671",
+          "hash": "2ab540eac5",
+          "title": "Bolt EV Academy: Home Charge Basics",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-534133671.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "690ee4afaba5c0baad80",
+          "mobile": [
+            34,
+            2,
+            42,
+            10
+          ],
+          "desktop": [
+            27,
+            14,
+            36,
+            23
+          ],
+          "z": {
+            "mobile": 4,
+            "desktop": 4
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "534134637",
+          "hash": "8b3e7de440",
+          "title": "Bolt EV Academy: Cold Weather Tips",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-534134637.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "6684a1866b46ff40013417b4",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 1
+}

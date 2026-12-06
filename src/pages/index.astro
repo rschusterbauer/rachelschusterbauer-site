@@ -1,21 +1,13 @@
 ---
-import Base from '../layouts/Base.astro';
-import { projects } from '../lib/projects.js';
-import { img } from '../lib/media.js';
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Section from '../components/Section.astro'
+import PortfolioGrid from '../components/PortfolioGrid.astro'
+import {getPage, headerTone} from '../lib/pages'
+
+const page = getPage('home')
 ---
-<Base>
-  <section class="intro">
-    <h1>Rachel Schusterbauer</h1>
-    <p class="lede">Creative leader across UX &amp; UI, brand experience, creative direction and interaction design.</p>
-  </section>
-  <ul class="grid" role="list">
-    {projects.map((p) => (
-      <li>
-        <a class="card" href={`/work/${p.slug}`}>
-          <img src={img(p.thumb)} alt="" loading="lazy" decoding="async" />
-          <span class="card-title">{p.title}</span>
-        </a>
-      </li>
-    ))}
-  </ul>
-</Base>
+
+<BaseLayout description={page.description} headerTone={headerTone(page)}>
+  {page.sections.map((s, i) => <Section section={s} first={i === 0} />)}
+  <PortfolioGrid />
+</BaseLayout>

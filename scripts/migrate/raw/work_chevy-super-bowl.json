@@ -1,0 +1,328 @@
+{
+ "file": "work_chevy-super-bowl.html",
+ "title": "Chevy Super Bowl \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667cc9a2d6b8415c14cf997c/1719457223439/Rainn_Sports_Thumbnail.png?format=1500w",
+ "sections": [
+  {
+   "id": "667cc9a2d6b8415c14cf9972",
+   "theme": "light",
+   "height": "large",
+   "customHeight": 85,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.0,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4fb828de-0ab4-4f64-8332-f631396323d2/rainn-OLA-masthead2.png",
+    "focal": "0.76171875,0.42029358743239764",
+    "size": "1478x700",
+    "effect": "none"
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background light' data-section-id=\"667cc9a2d6b8415c14cf9972\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667cca326275f77bfeda8e9a&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719454258125, &quot;updatedOn&quot;: 1719461293417, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719454258125, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;4fb828de-0ab4-4f64-8332-f631396323d2&quot;, &quot;systemDataVariants&quot;: &quot;1478x700,100w,300w,500w,750w,1000w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;rainn-OLA-masthead2.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.76171875, &quot;y&quot;: 0.42029358743239764, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;f6f9f9&quot;, &quot;topRightAverage&quot;: &quot;eef0ed&quot;, &quot;bottomLeftAverage&quot;: &quot;eef0ed&quot;, &quot;bottomRightAverage&quot;: &quot;c2c1c2&quot;, &quot;centerAverage&quot;: &quot;ecedeb&quot;, &quot;suggestedBgColor&quot;: &quot;c2c0c0&quot; }, &quot;urlId&quot;: &quot;2v0i1tgsjzj8z963f5j4oiv486y2sf&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4fb828de-0ab4-4f64-8332-f631396323d2/rainn-OLA-masthead2.png&quot;, &quot;contentType&quot;: &quot;image/png&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;1478x700&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.0, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 85, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;c"
+  },
+  {
+   "id": "667cc9a2d6b8415c14cf9975",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 10
+   },
+   "blocks": [
+    {
+     "id": "6d6c144adace6f08e0e5",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "5/4/9/13",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">Chevy Super Bowl Pre-Roll &amp; OLA</h2>"
+    },
+    {
+     "id": "edf62ae5377ae844513a",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "5/14/9/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">To amp up pre-game views of Chevy's Super Bowl ads, we launched a campaign with Rainn Wilson to draw viewers in.</p><p class=\"\" style=\"white-space:pre-wrap;\">Role: Art Director</p>"
+    }
+   ]
+  },
+  {
+   "id": "66c4d1e301ab1e2ba67a81dd",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"66c4d1e301ab1e2ba67a81dd\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4d1e3d4580d1360af5a27 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4d1e3d4580d1360af5a27 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4d1e3d4580d1360af5a27 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var(--s"
+  },
+  {
+   "id": "667cc9a2d6b8415c14cf9976",
+   "theme": "dark",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "square",
+     "scrollAnimation": "site-default",
+     "gutter": 30,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/dc7ba949-5765-4090-911d-3f20c2f2f3e3/rainn-1.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "rainn-1.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/80d0ddcd-7495-49c9-a228-5a9003a5d015/rainn3.png",
+      "dims": "1200x1200",
+      "focal": "0.5,0.5",
+      "alt": "rainn3.png",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"667cc9a2d6b8415c14cf9976\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667cc9a2d6b8415c14cf9976\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"square\" data-columns=\"2\" data-gutter=\"30\" data-props='{ \"aspectRatio\": \"square\", \"scrollAnimation\": \"site-default\", \"gutter\": 30, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/dc7ba949-5765-4090-911d-3f20c2f2f3e3/rainn-1.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/dc7ba949-5765-4090-911d-3f20c2f2f3e3/rainn-1.png\" data-image-"
+  },
+  {
+   "id": "66c4d1fb0d7009126027e27a",
+   "theme": "dark",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"dark\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle dark' data-section-id=\"66c4d1fb0d7009126027e27a\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;dark&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4d1fcd6c4006001640717 { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4d1fcd6c4006001640717 { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4d1fcd6c4006001640717 { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var(--s"
+  },
+  {
+   "id": "66c4d110f8d5d817f16d52ce",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 10,
+    "d": 17
+   },
+   "blocks": [
+    {
+     "id": "728a6d7443acf8a2a307",
+     "m": "1/1/9/11",
+     "mz": 4,
+     "d": "1/4/18/23",
+     "dz": 4,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "c2360a86-e173-443c-9409-01711909f995",
+      "ar": 1.4814814814814814,
+      "dur": 31.333333,
+      "audio": null
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    }
+   ]
+  },
+  {
+   "id": "667cc9a2d6b8415c14cf997a",
+   "theme": "white-bold",
+   "height": "small",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    22.0
+   ],
+   "rows": {
+    "m": 22,
+    "d": 32
+   },
+   "blocks": [
+    {
+     "id": "d0f6a138fb7a076bbaf7",
+     "m": "1/2/9/10",
+     "mz": 6,
+     "d": "1/5/11/16",
+     "dz": 6,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "1000884873",
+      "h": null
+     },
+     "arCss": null
+    },
+    {
+     "id": "yui_3_17_2_1_1724153526426_216256",
+     "m": "9/2/17/10",
+     "mz": 6,
+     "d": "3/11/17/27",
+     "dz": 6,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "native": {
+      "id": "8168ff81-dae5-464c-8dee-e9b7e7b43598",
+      "ar": 0.5,
+      "dur": 15.448767,
+      "audio": null
+     },
+     "settings": {
+      "muted": true,
+      "autoPlay": true,
+      "loop": true,
+      "controls": "none"
+     },
+     "arCss": "16/9"
+    },
+    {
+     "id": "yui_3_17_2_1_1724153526426_208605",
+     "m": "17/2/23/10",
+     "mz": 5,
+     "d": "11/5/26/16",
+     "dz": 5,
+     "mj": "center",
+     "dj": "center",
+     "type": "image",
+     "img": {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77b43ebf-e1e3-40d4-a85c-0974ef2006df/Rainn_Sports_Thumbnail.png",
+      "alt": "",
+      "dims": "1940x1766",
+      "focal": "0.5,0.5"
+     },
+     "fit": "cover",
+     "position": "center"
+    }
+   ]
+  },
+  {
+   "id": "66c4d237f463143abd7210eb",
+   "theme": "light",
+   "height": "custom",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10);",
+   "style": "min-height: 1vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 2,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"66c4d237f463143abd7210eb\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--custom&quot;, &quot;customSectionHeight&quot;: 1, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContentWidth&quot;: 50, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot; }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0, &quot;videoSourceProvider&quot;: &quot;none&quot; }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: { &quot;type&quot;: &quot;none&quot; }, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-fluid-engine-section style=\"min-height: 1vh;\" data-sqsp-section=\"fluid-engine\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' padding-top: calc(1vmax / 10); padding-bottom: calc(1vmax / 10); ' > <div class=\"content\" > <div data-fluid-engine=\"true\"><style> .fe-66c4d237dc6519668f24000e { --grid-gutter: calc(var(--sqs-mobile-site-gutter, 6vw) - 11.0px); --cell-max-width: calc( ( var(--sqs-site-max-width, 1500px) - (11.0px * (8 - 1)) ) / 8 ); display: grid; position: relative; grid-area: 1/1/-1/-1; grid-template-rows: repeat(2,minmax(24px, auto)); grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(8, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr); row-gap: 11.0px; column-gap: 11.0px; overflow-x: hidden; overflow-x: clip; } @media (min-width: 768px) { .background-width--inset .fe-66c4d237dc6519668f24000e { --inset-padding: calc(var(--sqs-site-gutter) * 2); } .fe-66c4d237dc6519668f24000e { --grid-gutter: calc(var(--sqs-site-gutter, 4vw) - 11.0px); --cell-max-width: calc( ( var("
+  }
+ ]
+}

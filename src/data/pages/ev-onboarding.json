@@ -1,0 +1,551 @@
+{
+  "slug": "work/ev-onboarding",
+  "title": "Chevy EV Onboarding",
+  "description": null,
+  "sections": [
+    {
+      "id": "66c6812bfbbd9e6686775473",
+      "theme": "dark-bold",
+      "height": "large",
+      "align": "top",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/onboarding-masthead.mp4",
+        "poster": "/media/video/onboarding-masthead.jpg",
+        "opacity": 0.92,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c6812bfbbd9e6686775476",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 11,
+        "d": 9
+      },
+      "blocks": [
+        {
+          "id": "778458b8b5c32e471ae9",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            5,
+            9,
+            12
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>chevy EV Onboarding</h2>"
+        },
+        {
+          "id": "0c9ceb660483164fa07b",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            12,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">We're creating a seamless and engaging experience that helps new EV owners get the most out of their vehicles. We want them to not only understand all the capabilities of their new EV but also feel the everyday joy of driving it. </p><pre><code>Role: Creative Director </code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "66c6812bfbbd9e6686775479",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 7,
+        "d": 19
+      },
+      "blocks": [
+        {
+          "id": "4eb9584a9d64d96e2db0",
+          "mobile": [
+            1,
+            2,
+            8,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/e50c65e4-a246-44dc-86bd-a4f858d68241.mp4",
+          "poster": "/media/video/e50c65e4-a246-44dc-86bd-a4f858d68241.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "66c6812bfbbd9e668677547a",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 50,
+        "aspect": "three-four-vertical",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/3e3ac0e0-onboarding-sev-1.webp",
+            "alt": "",
+            "width": 2064,
+            "height": 2030,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/b46e7b6e-onboarding-sev-2.webp",
+            "alt": "",
+            "width": 2064,
+            "height": 2030,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/b931a48c-onboarding-sev-3.webp",
+            "alt": "",
+            "width": 2064,
+            "height": 2030,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/46365e2e-onboarding-sev-4.webp",
+            "alt": "",
+            "width": 2064,
+            "height": 2030,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c6812bfbbd9e668677547e",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "7caee30de0fba853a013",
+          "mobile": [
+            2,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/f5e1c344-739f-46ed-a30d-d4864b17a582.mp4",
+          "poster": "/media/video/f5e1c344-739f-46ed-a30d-d4864b17a582.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "66c6ad0b74962e72c7df219b",
+      "theme": "dark-bold",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 36,
+        "d": 20
+      },
+      "gap": {
+        "row": 11,
+        "column": 30
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1724182799319_59803",
+          "mobile": [
+            1,
+            2,
+            3,
+            10
+          ],
+          "desktop": [
+            1,
+            5,
+            3,
+            10
+          ],
+          "z": {
+            "mobile": 5,
+            "desktop": 5
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h4>Silverado EV: Owner How-To Videos</h4>"
+        },
+        {
+          "id": "yui_3_17_2_1_1724182799319_73794",
+          "mobile": [
+            3,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            1,
+            10,
+            3,
+            23
+          ],
+          "z": {
+            "mobile": 6,
+            "desktop": 6
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p>Working with a tight budget and a quick turnaround, we produced a series of videos for new Silverado EV owners, helping them quickly get acquainted with their vehicle and its exciting new features.</p>"
+        },
+        {
+          "id": "ad50da13fcaa465c9944",
+          "mobile": [
+            8,
+            2,
+            16,
+            10
+          ],
+          "desktop": [
+            5,
+            5,
+            13,
+            14
+          ],
+          "z": {
+            "mobile": 4,
+            "desktop": 4
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "1001440345",
+          "hash": null,
+          "title": "GVMS0343000H_UNSLATED_GM_MY24_Silverado EV_Owner Videos_Powerbase_16x9_V1",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-1001440345.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "yui_3_17_2_1_1724182799319_48375",
+          "mobile": [
+            15,
+            2,
+            22,
+            10
+          ],
+          "desktop": [
+            13,
+            5,
+            21,
+            14
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "1001440373",
+          "hash": null,
+          "title": "GVMS0353000H_UNSLATED_GM_MY24_Silverado EV_Owner Videos_Charging_16x9_V1",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-1001440373.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "4d96fada18ca050d1f4f",
+          "mobile": [
+            22,
+            2,
+            30,
+            10
+          ],
+          "desktop": [
+            13,
+            14,
+            21,
+            23
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "1001440424",
+          "hash": null,
+          "title": "GVMS0383000H_UNSLATED_GM_MY24_Silverado EV_Owner Videos_Multi-Flex Midgate_16x9_V1",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-1001440424.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "d03b845d436ce04f13c1",
+          "mobile": [
+            29,
+            2,
+            37,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            13,
+            23
+          ],
+          "z": {
+            "mobile": 3,
+            "desktop": 3
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "1001440405",
+          "hash": null,
+          "title": "GVMS0373000H_UNSLATED_GM_MY24_Silverado EV_Owner Videos_Google Maps Routing Tech_16x9_V1",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-1001440405.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "66c68441acf207103dfc234d",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 56,
+      "customPadding": 5.6,
+      "align": "middle",
+      "rows": {
+        "m": 6,
+        "d": 14
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1724182799319_12996",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            1,
+            5,
+            15,
+            23
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "image",
+          "image": {
+            "src": "media/1dc669d8-day-of-delivery.webp",
+            "alt": "",
+            "width": 6000,
+            "height": 3375,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          "fit": "cover",
+          "position": "center"
+        }
+      ]
+    },
+    {
+      "id": "66c683a45ca11d048dd7d78f",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 19,
+      "customPadding": 1.9,
+      "align": "middle",
+      "rows": {
+        "m": 7,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1724182799319_95320",
+          "mobile": [
+            1,
+            2,
+            3,
+            10
+          ],
+          "desktop": [
+            2,
+            11,
+            3,
+            17
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h4 style=\"text-align:center;\">Onboarding Ecosystem </h4>"
+        },
+        {
+          "id": "923cc9ee2d90b08ac548",
+          "mobile": [
+            3,
+            2,
+            8,
+            10
+          ],
+          "desktop": [
+            3,
+            2,
+            18,
+            26
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "image",
+          "image": {
+            "src": "media/df90-440-ecosystem.webp",
+            "alt": "",
+            "width": 4664,
+            "height": 1900,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          "fit": "contain",
+          "position": "left",
+          "href": "/work/bolt-ev-academy"
+        }
+      ]
+    }
+  ],
+  "order": 2
+}

@@ -1,26 +1,11 @@
 ---
-import Base from '../layouts/Base.astro';
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Section from '../components/Section.astro'
+import {getPage, headerTone} from '../lib/pages'
+
+const page = getPage('about')
 ---
-<Base title="About">
-  <section class="about">
-    <h1>About</h1>
-    <p class="tags">UX &amp; UI <span aria-hidden="true">⁎</span> Brand Experience <span aria-hidden="true">⁎</span> Creative Direction <span aria-hidden="true">⁎</span> Interaction Design</p>
-    <p class="lede">I am a multidisciplinary creative leader with over 15 years of experience in graphic design, digital systems, and content creation. My passion lies in blending creativity with strategic thinking, always putting people at the heart of every design decision. I thrive in fast-paced environments, bringing order and structure through thoughtful planning, while continuously prioritizing the user experience as the foundation of my work. From leading cross-functional teams to modernizing workflows with new technologies, I am committed to cultivating innovation and driving impactful results.</p>
-    <div class="pillars">
-      <div>
-        <h2>User-Centered Design</h2>
-        <p>Applied a strong analytical mindset and creative vision, combined with a deep understanding of user needs, to craft engaging experiences that resonated with audiences. Ensuring designs were intuitive, accessible, and user focused.</p>
-      </div>
-      <div>
-        <h2>Content Creation</h2>
-        <p>Crafted a tiny talk show with Funny or Die, convinced Rainn Wilson to dance in raining ham, and showcased the Lego Batmobile in all its blocky glory. Delved into real talk with engineers and conjured up a slew of Chevy internet magic.</p>
-      </div>
-      <div>
-        <h2>Creative Leadership</h2>
-        <p>Known for inspiring and energizing others and building a community of creative collaboration. Challenged outdated ideas, united people around shared goals, and drove innovation and growth, to build a forward-thinking and successful team.</p>
-      </div>
-    </div>
-    <h2>Contact</h2>
-    <p><a href="mailto:rachelschusterbauer@gmail.com">rachelschusterbauer@gmail.com</a> · <a href="https://www.linkedin.com/in/rachelschusterbauer/">LinkedIn</a></p>
-  </section>
-</Base>
+
+<BaseLayout title={page.title} description={page.description} headerTone={headerTone(page)}>
+  {page.sections.map((s, i) => <Section section={s} first={i === 0} />)}
+</BaseLayout>

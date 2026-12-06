@@ -1,0 +1,90 @@
+{
+  "slug": "",
+  "title": "Rachel Schusterbauer",
+  "description": null,
+  "sections": [
+    {
+      "id": "66c3e1d9c1710d0470ed7800",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 5,
+        "d": 8
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/sizzle2-5.mp4",
+        "poster": "/media/video/sizzle2-5.jpg",
+        "opacity": 0.58,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1724113329602_12832",
+          "mobile": [
+            1,
+            2,
+            4,
+            10
+          ],
+          "desktop": [
+            1,
+            2,
+            7,
+            26
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h1>Rachel<br>Schusterbauer</h1>"
+        },
+        {
+          "id": "yui_3_17_2_1_1724117645546_94794",
+          "mobile": [
+            3,
+            2,
+            6,
+            7
+          ],
+          "desktop": [
+            6,
+            2,
+            9,
+            7
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "button",
+          "text": "Connect",
+          "href": "mailto:rachelschusterbauer@gmail.com"
+        }
+      ]
+    },
+    {
+      "id": "66c3e9910cad3c577167fb9e",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ]
+}

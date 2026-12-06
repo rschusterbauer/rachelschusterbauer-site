@@ -1,0 +1,48 @@
+---
+import type {Section} from '../lib/types'
+import Img from './Img.astro'
+
+interface Props {
+  gallery: NonNullable<Section['gallery']>
+  theme: string
+  first?: boolean
+}
+const {gallery: g, theme, first = false} = Astro.props
+
+// Squarespace gutter setting → gap: 30 = 1.5vw, 50 = 2.5vw.
+const gutter = `${g.gutter / 20}vw`
+// Masonry spaces images a little tighter (measured on the live site: 30 → 1.36vw).
+const masonryGutter = `${((g.gutter / 30) * 1.36).toFixed(2)}vw`
+const ASPECT: Record<string, string> = {
+  square: '1 / 1',
+  'three-four-vertical': '3 / 4',
+  'four-three-standard': '4 / 3',
+  'two-three-vertical': '2 / 3',
+  'three-two-standard': '3 / 2',
+  'sixteen-nine-widescreen': '16 / 9',
+}
+const aspect = ASPECT[g.aspect] ?? '1 / 1'
+const sizes = `(min-width: 768px) ${Math.round(92 / g.columns)}vw, 92vw`
+---
+
+<section
+  class:list={['page-section', 'gallery-section', {'gallery-section--full-bleed': g.width === 'full-bleed'}]}
+  data-theme={theme}
+  style={`--columns: ${g.columns}; --gutter: ${gutter}; --masonry-gutter: ${masonryGutter}; --aspect: ${aspect}`}
+>
+  <div class:list={[`gallery-${g.layout}`]} style={g.layout === 'strips' && g.rowHeight ? `--row-height: ${g.rowHeight}px` : undefined}>
+    {
+      g.images.map((img) => (
+        <figure>
+          {img.href ? (
+            <a href={img.href}>
+              <Img image={img} sizes={sizes} eager={first} />
+            </a>
+          ) : (
+            <Img image={img} sizes={sizes} eager={first} />
+          )}
+        </figure>
+      ))
+    }
+  </div>
+</section>

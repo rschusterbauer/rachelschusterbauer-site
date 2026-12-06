@@ -1,0 +1,827 @@
+[
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719932764086-4W6R04AN94QEG0LTTJ8V/Redesign-Gif_1.gif",
+    "original": "Redesign-Gif_1.gif",
+    "project": "home",
+    "local": "public/media/anim/4w6r04an-redesign-gif-1.webp",
+    "poster": "src/assets/media/4w6r04an-redesign-gif-1.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/63871ae6-39d7-4c54-9138-4fee0bbb8219/RS-Gif-2-tsp.gif",
+    "original": "RS-Gif-2-tsp.gif",
+    "project": "home",
+    "local": "public/media/anim/63871ae6-rs-gif-2-tsp.webp",
+    "poster": "src/assets/media/63871ae6-rs-gif-2-tsp.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719426588198-8KJ1NZDCRSHNOQQJPPLV/small-car4.gif",
+    "original": "small-car4.gif",
+    "project": "home",
+    "local": "public/media/anim/8kj1nzdc-small-car4.webp",
+    "poster": "src/assets/media/8kj1nzdc-small-car4.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1724294862900-B5DGVSZ4KW83T19V5Q26/EV-Onboarding-Landing-v3.gif",
+    "original": "EV-Onboarding-Landing-v3.gif",
+    "project": "home",
+    "local": "public/media/anim/b5dgvsz4-ev-onboarding-landing-v3.webp",
+    "poster": "src/assets/media/b5dgvsz4-ev-onboarding-landing-v3.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719412478879-GHA4R512125MFUQQT319/SEV-Battery-v2.gif",
+    "original": "SEV-Battery-v2.gif",
+    "project": "home",
+    "local": "public/media/anim/gha4r512-sev-battery-v2.webp",
+    "poster": "src/assets/media/gha4r512-sev-battery-v2.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719433218862-O6MC6G44KKQE3UNHKEAQ/Chevy-Life-Thumb2.gif",
+    "original": "Chevy-Life-Thumb2.gif",
+    "project": "home",
+    "local": "public/media/anim/o6mc6g44-chevy-life-thumb2.webp",
+    "poster": "src/assets/media/o6mc6g44-chevy-life-thumb2.jpg"
+  },
+  {
+    "kind": "gif",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719416507385-ZLPJCYPFIUP3VR02KMR3/Bolt_EV_Academy_v1.gif",
+    "original": "Bolt_EV_Academy_v1.gif",
+    "project": "home",
+    "local": "public/media/anim/zlpjcypf-bolt-ev-academy-v1.webp",
+    "poster": "src/assets/media/zlpjcypf-bolt-ev-academy-v1.jpg"
+  },
+  {
+    "kind": "video",
+    "id": "8168ff81-dae5-464c-8dee-e9b7e7b43598",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/8168ff81-dae5-464c-8dee-e9b7e7b43598/playlist.m3u8",
+    "original": "8168ff81-dae5-464c-8dee-e9b7e7b43598.mp4",
+    "project": "chevy-super-bowl",
+    "local": "public/media/video/8168ff81-dae5-464c-8dee-e9b7e7b43598.mp4",
+    "poster": "public/media/video/8168ff81-dae5-464c-8dee-e9b7e7b43598.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "84536ee1-f780-41c4-939a-a6f445fc456c",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/84536ee1-f780-41c4-939a-a6f445fc456c/playlist.m3u8",
+    "original": "84536ee1-f780-41c4-939a-a6f445fc456c.mp4",
+    "project": "e-ray",
+    "local": "public/media/video/84536ee1-f780-41c4-939a-a6f445fc456c.mp4",
+    "poster": "public/media/video/84536ee1-f780-41c4-939a-a6f445fc456c.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "8c49316b-025e-438a-a227-2280ea05df23",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/8c49316b-025e-438a-a227-2280ea05df23/playlist.m3u8",
+    "original": "8c49316b-025e-438a-a227-2280ea05df23.mp4",
+    "project": "2019-silverado",
+    "local": "public/media/video/8c49316b-025e-438a-a227-2280ea05df23.mp4",
+    "poster": "public/media/video/8c49316b-025e-438a-a227-2280ea05df23.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56/playlist.m3u8",
+    "original": "aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56.mp4",
+    "project": "silverado-ev-reveal",
+    "local": "public/media/video/aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56.mp4",
+    "poster": "public/media/video/aaf14c35-7e3d-4f4a-bed0-a95bb71a5a56.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "484978bd-92d8-49a2-b4db-051641190b1c",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/484978bd-92d8-49a2-b4db-051641190b1c/playlist.m3u8",
+    "original": "Bolt Academy Masthead.mp4",
+    "project": "bolt-ev-academy",
+    "local": "public/media/video/bolt-academy-masthead.mp4",
+    "poster": "public/media/video/bolt-academy-masthead.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "c2360a86-e173-443c-9409-01711909f995",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c2360a86-e173-443c-9409-01711909f995/playlist.m3u8",
+    "original": "c2360a86-e173-443c-9409-01711909f995.mp4",
+    "project": "chevy-super-bowl",
+    "local": "public/media/video/c2360a86-e173-443c-9409-01711909f995.mp4",
+    "poster": "public/media/video/c2360a86-e173-443c-9409-01711909f995.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0/playlist.m3u8",
+    "original": "c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0.mp4",
+    "project": "chevy-site-redesign",
+    "local": "public/media/video/c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0.mp4",
+    "poster": "public/media/video/c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "e50c65e4-a246-44dc-86bd-a4f858d68241",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/e50c65e4-a246-44dc-86bd-a4f858d68241/playlist.m3u8",
+    "original": "e50c65e4-a246-44dc-86bd-a4f858d68241.mp4",
+    "project": "ev-onboarding",
+    "local": "public/media/video/e50c65e4-a246-44dc-86bd-a4f858d68241.mp4",
+    "poster": "public/media/video/e50c65e4-a246-44dc-86bd-a4f858d68241.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "ead2c4fd-c406-40c6-b2a2-3e06d6fa062d",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/ead2c4fd-c406-40c6-b2a2-3e06d6fa062d/playlist.m3u8",
+    "original": "ead2c4fd-c406-40c6-b2a2-3e06d6fa062d.mp4",
+    "project": "chevy-site-redesign",
+    "local": "public/media/video/ead2c4fd-c406-40c6-b2a2-3e06d6fa062d.mp4",
+    "poster": "public/media/video/ead2c4fd-c406-40c6-b2a2-3e06d6fa062d.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "690f9f52-c176-4948-b773-1fed65355523",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/690f9f52-c176-4948-b773-1fed65355523/playlist.m3u8",
+    "original": "eRay-masthead-3.mp4",
+    "project": "e-ray",
+    "local": "public/media/video/eray-masthead-3.mp4",
+    "poster": "public/media/video/eray-masthead-3.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "f5e1c344-739f-46ed-a30d-d4864b17a582",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/f5e1c344-739f-46ed-a30d-d4864b17a582/playlist.m3u8",
+    "original": "f5e1c344-739f-46ed-a30d-d4864b17a582.mp4",
+    "project": "ev-onboarding",
+    "local": "public/media/video/f5e1c344-739f-46ed-a30d-d4864b17a582.mp4",
+    "poster": "public/media/video/f5e1c344-739f-46ed-a30d-d4864b17a582.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "d52465ed-fce0-41b2-8975-1e66cd872804",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/d52465ed-fce0-41b2-8975-1e66cd872804/playlist.m3u8",
+    "original": "Onboarding-Masthead.mp4",
+    "project": "ev-onboarding",
+    "local": "public/media/video/onboarding-masthead.mp4",
+    "poster": "public/media/video/onboarding-masthead.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "b2b704ee-113f-4548-95dd-7d38b65f486c",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b2b704ee-113f-4548-95dd-7d38b65f486c/playlist.m3u8",
+    "original": "Redesign-Masthead_3.mp4",
+    "project": "chevy-site-redesign",
+    "local": "public/media/video/redesign-masthead-3.mp4",
+    "poster": "public/media/video/redesign-masthead-3.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "77fa75f6-3301-4a7e-86e0-b83592a33f25",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77fa75f6-3301-4a7e-86e0-b83592a33f25/playlist.m3u8",
+    "original": "SEV-Masthead.mp4",
+    "project": "silverado-ev-reveal",
+    "local": "public/media/video/sev-masthead.mp4",
+    "poster": "public/media/video/sev-masthead.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "02f3059b-47b6-4e71-a1de-90e37be93c6f",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/02f3059b-47b6-4e71-a1de-90e37be93c6f/playlist.m3u8",
+    "original": "silv-running1.mp4",
+    "project": "2019-silverado",
+    "local": "public/media/video/silv-running1.mp4",
+    "poster": "public/media/video/silv-running1.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "video",
+    "id": "d48402fe-9ddd-467e-9007-af06efd2a25c",
+    "url": "https://video.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/d48402fe-9ddd-467e-9007-af06efd2a25c/playlist.m3u8",
+    "original": "Sizzle2_5.mp4",
+    "project": "home",
+    "local": "public/media/video/sizzle2-5.mp4",
+    "poster": "public/media/video/sizzle2-5.jpg",
+    "keepAudio": false
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/17c67385-6747-4a8c-bc9c-5ec0a8ccf16e/GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-6.png",
+    "original": "GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-6.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/17c67385-gwms2258000h-my19-silv-silverado-digital-videos-towing-v1-90.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1dc669d8-3f34-44fe-a816-e65177bbcb33/Day+of+delivery.png",
+    "original": "Day of delivery.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/1dc669d8-day-of-delivery.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1eab522e-e245-46a3-9043-875c0dc7aafd/Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-7.png",
+    "original": "Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-7.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/1eab522e-chevy-smalltalktrak-348-web-proreshq-wm-7.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/2476558c-fb2e-4477-a719-dbf23791281d/EV-life-2.png",
+    "original": "EV-life-2.png",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/2476558c-ev-life-2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/26b082bf-0935-40c5-98fe-97528800dabd/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-2.png",
+    "original": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-2.png",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/26b082bf-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/27160c12-f07b-4342-ba27-d88cdc184cf8/ev-life-1.png",
+    "original": "ev-life-1.png",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/27160c12-ev-life-1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/29277f0b-ee12-4144-9cc8-f12a91b0394b/eray-6.png",
+    "original": "eray-6.png",
+    "project": "e-ray",
+    "local": "src/assets/media/29277f0b-eray-6.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/2ee9d592-f4ca-4c23-887d-1ddacd1d08c0/Small-car-quiz.png",
+    "original": "Small-car-quiz.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/2ee9d592-small-car-quiz.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/37fed4e7-a7a6-4b0c-99c6-200afe59d0d9/Chevy_SmallTalkSonic_358_WEB_ProResHQ-3.png",
+    "original": "Chevy_SmallTalkSonic_358_WEB_ProResHQ-3.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/37fed4e7-chevy-smalltalksonic-358-web-proreshq-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/3e3ac0e0-1402-4c73-a506-672de2120fa9/Onboarding-SEV-1.png",
+    "original": "Onboarding-SEV-1.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/3e3ac0e0-onboarding-sev-1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/41678c1b-2239-4d0a-aef3-a460f53c557c/19Silv-Masthead.png",
+    "original": "19Silv-Masthead.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/41678c1b-19silv-masthead.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/436b9105-0862-4965-83c3-3501fdf73c2f/Chevy_SmallTalkSonic_358_WEB_ProResHQ-2.png",
+    "original": "Chevy_SmallTalkSonic_358_WEB_ProResHQ-2.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/436b9105-chevy-smalltalksonic-358-web-proreshq-2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/46365e2e-5757-40c3-bae9-6f380f448901/Onboarding-SEV-4.png",
+    "original": "Onboarding-SEV-4.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/46365e2e-onboarding-sev-4.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/469db42d-1220-4b53-a7f4-db074b8b57da/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-4.png",
+    "original": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-4.png",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/469db42d-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4bb47dd2-b90f-4c33-8a5d-2fe1d74f97d8/GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-7.png",
+    "original": "GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-7.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/4bb47dd2-gwms2268000h-my19-silv-silverado-digital-videos-capability-v.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c0039fc-74c9-4894-82e8-3b4829d34ec5/Bolt-Academy-Hero-Still_v2.jpg",
+    "original": "Bolt-Academy-Hero-Still_v2.jpg",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/4c0039fc-bolt-academy-hero-still-v2.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c68cf8e-2ef7-4779-b505-fa064a130a89/_SEV-1-detail4.png",
+    "original": "_SEV-1-detail4.png",
+    "project": "silverado-ev-reveal",
+    "local": "src/assets/media/4c68cf8e-sev-1-detail4.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4c6ca41d-11fd-4b30-93fb-4ff4146f06db/CGT-Masthead.png",
+    "original": "CGT-Masthead.png",
+    "project": "cgt-tv",
+    "local": "src/assets/media/4c6ca41d-cgt-masthead.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4ca467f9-095b-4bf3-ab1a-60e880c9c1d4/equinox12.png",
+    "original": "equinox12.png",
+    "project": "all-new-equinox",
+    "local": "src/assets/media/4ca467f9-equinox12.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4cd0ddc4-0ea4-4cc0-8ba7-37fec2e6551a/Bolt-Work-Image-3.jpg",
+    "original": "Bolt-Work-Image-3.jpg",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/4cd0ddc4-bolt-work-image-3.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4fb828de-0ab4-4f64-8332-f631396323d2/rainn-OLA-masthead2.png",
+    "original": "rainn-OLA-masthead2.png",
+    "project": "chevy-super-bowl",
+    "local": "src/assets/media/4fb828de-rainn-ola-masthead2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/578067de-8b17-4848-8305-962f8d4d1988/Chevy_SmallTalkSpark_318_WEB_ProResHQ-5.png",
+    "original": "Chevy_SmallTalkSpark_318_WEB_ProResHQ-5.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/578067de-chevy-smalltalkspark-318-web-proreshq-5.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/6688ae09-de51-4474-b0bf-d1eae12dcd61/CGT-1.png",
+    "original": "CGT-1.png",
+    "project": "cgt-tv",
+    "local": "src/assets/media/6688ae09-cgt-1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/73c41ded-4b70-40e9-b882-345c21e35484/Lego-Site.png",
+    "original": "Lego-Site.png",
+    "project": "lego-batmobile",
+    "local": "src/assets/media/73c41ded-lego-site.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77b43ebf-e1e3-40d4-a85c-0974ef2006df/Rainn_Sports_Thumbnail.png",
+    "original": "Rainn_Sports_Thumbnail.png",
+    "project": "chevy-super-bowl",
+    "local": "src/assets/media/77b43ebf-rainn-sports-thumbnail.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/77e46d41-3257-4e14-bb85-e9da3f84e3e5/small-car-masthead-3.png",
+    "original": "small-car-masthead-3.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/77e46d41-small-car-masthead-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/7e0fb4c8-2903-413a-b9cf-d43e7e28a86d/_SEV-1-detail.png",
+    "original": "_SEV-1-detail.png",
+    "project": "silverado-ev-reveal",
+    "local": "src/assets/media/7e0fb4c8-sev-1-detail.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/7ff8e7cd-2fbc-4f06-8f03-1742ed5198ba/GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-5.png",
+    "original": "GWMS2258000H_MY19_SILV_Silverado_Digital_Videos_Towing_v1_90_ENG-5.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/7ff8e7cd-gwms2258000h-my19-silv-silverado-digital-videos-towing-v1-90.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/80d0ddcd-7495-49c9-a228-5a9003a5d015/rainn3.png",
+    "original": "rainn3.png",
+    "project": "chevy-super-bowl",
+    "local": "src/assets/media/80d0ddcd-rainn3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/81c3815c-cd77-43c7-9a50-6bfc6f6d2279/GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-8.png",
+    "original": "GWMS2268000H_MY19_SILV_Silverado_Digital_Videos_Capability_v1_60_ENG-8.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/81c3815c-gwms2268000h-my19-silv-silverado-digital-videos-capability-v.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/14472657-8f76-48f1-9968-49cf728b40e2/GWMS2278000H_MY19_SILV_Silverado_Digital_Videos_Interior_v1_60_ENG-10.png",
+    "original": "GWMS2278000H_MY19_SILV_Silverado_Digital_Videos_Interior_v1_60_ENG-10.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/8f76-48f-gwms2278000h-my19-silv-silverado-digital-videos-interior-v1-.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/911b2952-e64a-4368-96c2-1f74ddc5ce72/Small-car-draw.png",
+    "original": "Small-car-draw.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/911b2952-small-car-draw.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/9a31b30e-b99b-44f1-ab76-974f55172c6c/CGT-3.png",
+    "original": "CGT-3.png",
+    "project": "cgt-tv",
+    "local": "src/assets/media/9a31b30e-cgt-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/9d3e3ecb-cdd4-441b-b023-ed7ce8732347/Equinox-Reveal-Mastheads.png",
+    "original": "Equinox-Reveal-Mastheads.png",
+    "project": "all-new-equinox",
+    "local": "src/assets/media/9d3e3ecb-equinox-reveal-mastheads.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/9f798663-c842-4ddb-9db3-bb7567e10364/eray-3.png",
+    "original": "eray-3.png",
+    "project": "e-ray",
+    "local": "src/assets/media/9f798663-eray-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/a02b7f5e-735d-4e34-a860-0f089ae585d4/CBM-Masthead.png",
+    "original": "CBM-Masthead.png",
+    "project": "lego-batmobile",
+    "local": "src/assets/media/a02b7f5e-cbm-masthead.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/a6810111-30dc-408e-8488-9ea2a75dbb7d/grade_ref_0902.jpg",
+    "original": "grade_ref_0902.jpg",
+    "project": "all-new-equinox",
+    "local": "src/assets/media/a6810111-grade-ref-0902.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/aa641ba0-4478-44b5-82b8-6ee17f859952/GWMS2238000H_MY19_SILV_Silverado_Digital_Videos_Durabed_v1_60_ENG-2.png",
+    "original": "GWMS2238000H_MY19_SILV_Silverado_Digital_Videos_Durabed_v1_60_ENG-2.png",
+    "project": "2019-silverado",
+    "local": "src/assets/media/aa641ba0-gwms2238000h-my19-silv-silverado-digital-videos-durabed-v1-6.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b1e5b4cb-7990-4853-b82e-cc54042944ca/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png",
+    "original": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264.png",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/b1e5b4cb-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b3b6c3f9-db91-4dc6-8367-97cf4f7d29a0/Bolt+EV+Effies+-+Positive+Change+-+FINAL-1.png",
+    "original": "Bolt EV Effies - Positive Change - FINAL-1.png",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/b3b6c3f9-bolt-ev-effies-positive-change-final-1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b45bcc39-a331-4734-b69d-b4b7fd12c63d/eray-7.png",
+    "original": "eray-7.png",
+    "project": "e-ray",
+    "local": "src/assets/media/b45bcc39-eray-7.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b46e7b6e-3fb2-4275-8a1e-89c6a051cb5c/Onboarding-SEV-2.png",
+    "original": "Onboarding-SEV-2.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/b46e7b6e-onboarding-sev-2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b76d5abd-2bdf-41a1-842d-5f5c67ca75c6/EV-life-3.png",
+    "original": "EV-life-3.png",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/b76d5abd-ev-life-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/b931a48c-60b0-4bd1-aa9c-8fee555bcaec/Onboarding-SEV-3.png",
+    "original": "Onboarding-SEV-3.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/b931a48c-onboarding-sev-3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c04a14a1-7f3f-42fd-b7f7-9852b69f8d8c/GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-3.png",
+    "original": "GWMA0030000H_NoSlate_BoltEV_ChargingTypes_117s_National_H264-3.png",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/c04a14a1-gwma0030000h-noslate-boltev-chargingtypes-117s-national-h264.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/c4844db0-bed9-4a91-a253-67df2795cc38/img1.png",
+    "original": "img1.png",
+    "project": "chevy-site-redesign",
+    "local": "src/assets/media/c4844db0-img1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/cba7399b-e101-405d-ada6-d1a3628d98ed/EV-life-4.png",
+    "original": "EV-life-4.png",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/cba7399b-ev-life-4.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/d7f1c008-b411-440c-8196-ecbc9f2c150e/img4.png",
+    "original": "img4.png",
+    "project": "chevy-site-redesign",
+    "local": "src/assets/media/d7f1c008-img4.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/da5e7b95-87c2-46f0-8f25-39c65f4123fd/img3.png",
+    "original": "img3.png",
+    "project": "chevy-site-redesign",
+    "local": "src/assets/media/da5e7b95-img3.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/dc7ba949-5765-4090-911d-3f20c2f2f3e3/rainn-1.png",
+    "original": "rainn-1.png",
+    "project": "chevy-super-bowl",
+    "local": "src/assets/media/dc7ba949-rainn-1.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/70609500-df90-440e-b6fe-bf94d66f5f71/Ecosystem.png",
+    "original": "Ecosystem.png",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/df90-440-ecosystem.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/e41d3125-1c2c-4335-972d-69690f8b7b15/Chevy_SmallTalkSpark_318_WEB_ProResHQ-4.png",
+    "original": "Chevy_SmallTalkSpark_318_WEB_ProResHQ-4.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/e41d3125-chevy-smalltalkspark-318-web-proreshq-4.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/eb11bd1c-0fdf-42c0-883a-6cd72fcb5008/lbm-01.png",
+    "original": "lbm-01.png",
+    "project": "lego-batmobile",
+    "local": "src/assets/media/eb11bd1c-lbm-01.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/f210ad32-6aa5-4052-846d-90ed4c7f2622/lbm-03.png",
+    "original": "lbm-03.png",
+    "project": "lego-batmobile",
+    "local": "src/assets/media/f210ad32-lbm-03.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/f8827a44-39ed-4e6d-8c6a-849fc381852f/img5.png",
+    "original": "img5.png",
+    "project": "chevy-site-redesign",
+    "local": "src/assets/media/f8827a44-img5.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/faafdcfb-5c74-4663-ac54-923cbaa8a734/eray-2.png",
+    "original": "eray-2.png",
+    "project": "e-ray",
+    "local": "src/assets/media/faafdcfb-eray-2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/fd80dffc-36b0-41c7-acc0-b50f9d5fa714/Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-6.png",
+    "original": "Chevy_SmallTalkTrak_348_WEB_ProResHQ_WM-6.png",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/fd80dffc-chevy-smalltalktrak-348-web-proreshq-wm-6.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719427364673-FJ5VISLW62ENIXZEXB5X/2019-silverado-thumb.png",
+    "original": "2019-silverado-thumb.png",
+    "project": "home",
+    "local": "src/assets/media/fj5vislw-2019-silverado-thumb.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719454164083-MSPLW713GLRCFJ44MIKL/Rainn_Sports_Thumbnail.png",
+    "original": "Rainn_Sports_Thumbnail.png",
+    "project": "home",
+    "local": "src/assets/media/msplw713-rainn-sports-thumbnail.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719513259203-ODBP7K75GSCCB6P71ZVG/eRay-Thumb.png",
+    "original": "eRay-Thumb.png",
+    "project": "home",
+    "local": "src/assets/media/odbp7k75-eray-thumb.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719457499466-R473RW6VOBIWKRAWURTG/Batmobile-Thumb2.png",
+    "original": "Batmobile-Thumb2.png",
+    "project": "home",
+    "local": "src/assets/media/r473rw6v-batmobile-thumb2.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719459037375-UXE6YXMM3KCJW64600OD/Equinox-Reveal-Thumbnail.png",
+    "original": "Equinox-Reveal-Thumbnail.png",
+    "project": "home",
+    "local": "src/assets/media/uxe6yxmm-equinox-reveal-thumbnail.webp"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1917044391-f7f806403124c02d31833afb5bfb5ca6b581e9fac244e666621b0ae1739a95b9-d_1280",
+    "original": "1917044391-f7f806403124c02d31833afb5bfb5ca6b581e9fac244e666621b0ae1739a95b9-d_1280",
+    "project": "chevy-super-bowl",
+    "local": "src/assets/media/vimeo-1000884873.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1917657673-7d9042956bdb6a44a4204bce3b25bc1a7566892c03bd4272f896afc33a64d415-d_1280",
+    "original": "1917657673-7d9042956bdb6a44a4204bce3b25bc1a7566892c03bd4272f896afc33a64d415-d_1280",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/vimeo-1001440345.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1917656572-1dd71f5bc8a9449b142d9533170cf2f5ef7222a12bf8a3b243a8112c38bad83f-d_1280",
+    "original": "1917656572-1dd71f5bc8a9449b142d9533170cf2f5ef7222a12bf8a3b243a8112c38bad83f-d_1280",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/vimeo-1001440373.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1917656213-4fa68f5fb192cd8ed7d2a10c36b13185454c4125d5decd8d93987d58da8720c9-d_1280",
+    "original": "1917656213-4fa68f5fb192cd8ed7d2a10c36b13185454c4125d5decd8d93987d58da8720c9-d_1280",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/vimeo-1001440405.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1917657013-171014ff7c6b0e597c9570b12c5c751ee63e1e7d1e9ccb0c955d4d4b215d88f0-d_1280",
+    "original": "1917657013-171014ff7c6b0e597c9570b12c5c751ee63e1e7d1e9ccb0c955d4d4b215d88f0-d_1280",
+    "project": "ev-onboarding",
+    "local": "src/assets/media/vimeo-1001440424.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676353293-b63446a661921f14b304da6a55e3d37f94cccdc349d4c6de0c3943656c26a33b-d_1280",
+    "original": "676353293-b63446a661921f14b304da6a55e3d37f94cccdc349d4c6de0c3943656c26a33b-d_1280",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/vimeo-250138637.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676152660-f86f7152dab8f52f4e51e040ab74e16714de4bed147c3fba9509b547f56afabb-d_1280",
+    "original": "676152660-f86f7152dab8f52f4e51e040ab74e16714de4bed147c3fba9509b547f56afabb-d_1280",
+    "project": "lego-batmobile",
+    "local": "src/assets/media/vimeo-250141709.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676371836-6489f8f1f61a042c7bb35407213d5cf1e341da446fe87f51b4179917f6eea1bf-d_1280",
+    "original": "676371836-6489f8f1f61a042c7bb35407213d5cf1e341da446fe87f51b4179917f6eea1bf-d_1280",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/vimeo-250141831.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676151433-ba977bb45793c38bb86e15f3e26f3d78172e97e518ba09a5e7977ec6bba7d628-d_1280",
+    "original": "676151433-ba977bb45793c38bb86e15f3e26f3d78172e97e518ba09a5e7977ec6bba7d628-d_1280",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/vimeo-250141872.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676151493-472e01fea81d40b0d8365bd42696c456670d03248de73741e1589a246d9923d2-d_1280",
+    "original": "676151493-472e01fea81d40b0d8365bd42696c456670d03248de73741e1589a246d9923d2-d_1280",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/vimeo-250141926.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676360363-24c32fb5d1f63e137032fac97ab276daaacc34638c00e5c79a141a99f672ef05-d_1280",
+    "original": "676360363-24c32fb5d1f63e137032fac97ab276daaacc34638c00e5c79a141a99f672ef05-d_1280",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/vimeo-250142761.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676371517-7bfb966b8c2f7213bd012749a9510808d0ebbf6db387e1f5ebdca1087380f7a2-d_1280",
+    "original": "676371517-7bfb966b8c2f7213bd012749a9510808d0ebbf6db387e1f5ebdca1087380f7a2-d_1280",
+    "project": "chevy-small-car",
+    "local": "src/assets/media/vimeo-250142769.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676164601-5ff955e943171c989d2cb9259b8a9bd31ac1b4217df196e59966c4ecb40aafea-d_1280",
+    "original": "676164601-5ff955e943171c989d2cb9259b8a9bd31ac1b4217df196e59966c4ecb40aafea-d_1280",
+    "project": "all-new-equinox",
+    "local": "src/assets/media/vimeo-250151716.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676352866-68db757a73a96df4907b2b8fd31f4580b50bed70e2973caa8ed853d3bd5fc86d-d_1280",
+    "original": "676352866-68db757a73a96df4907b2b8fd31f4580b50bed70e2973caa8ed853d3bd5fc86d-d_1280",
+    "project": "chevy-ev-life",
+    "local": "src/assets/media/vimeo-250296637.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/676615432-a7a7a13d6a1e38dd9a76c34938f1090dbe01ad21a395f82d21de534a7579fdfb-d_1280",
+    "original": "676615432-a7a7a13d6a1e38dd9a76c34938f1090dbe01ad21a395f82d21de534a7579fdfb-d_1280",
+    "project": "cgt-tv",
+    "local": "src/assets/media/vimeo-250504311.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/743665606-fa13d49cd152e25963c22601fa3c069ff7c58734eb055f01692038e76eaeb223-d_1280",
+    "original": "743665606-fa13d49cd152e25963c22601fa3c069ff7c58734eb055f01692038e76eaeb223-d_1280",
+    "project": "2019-silverado",
+    "local": "src/assets/media/vimeo-299491938.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/743666158-e311125e2f20a9816f2689cfd748e06ae3c7aec11a3c249a8bc7eaf45a8022d9-d_1280",
+    "original": "743666158-e311125e2f20a9816f2689cfd748e06ae3c7aec11a3c249a8bc7eaf45a8022d9-d_1280",
+    "project": "2019-silverado",
+    "local": "src/assets/media/vimeo-299497136.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/743658732-1d41022ae1a68eb4a084c930e4230d0d0cdcc7e2a77f2e2cbe51bcd1939d6e18-d_1280",
+    "original": "743658732-1d41022ae1a68eb4a084c930e4230d0d0cdcc7e2a77f2e2cbe51bcd1939d6e18-d_1280",
+    "project": "2019-silverado",
+    "local": "src/assets/media/vimeo-304436907.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/743665234-9ddc2107314e95e44db6dfd62804358980247306958785a046a5f79b2341fafb-d_1280",
+    "original": "743665234-9ddc2107314e95e44db6dfd62804358980247306958785a046a5f79b2341fafb-d_1280",
+    "project": "2019-silverado",
+    "local": "src/assets/media/vimeo-304437049.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1105648008-1ee6ed280b4ee6c1b37d5ef872ca3d3721cc907790ae6244a5b330dec2d032ec-d_1280",
+    "original": "1105648008-1ee6ed280b4ee6c1b37d5ef872ca3d3721cc907790ae6244a5b330dec2d032ec-d_1280",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/vimeo-534133267.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1105648163-e692f8af0801ca028e9be764271c7a61a60d56f2e0947b7b37456df579af7ce0-d_1280",
+    "original": "1105648163-e692f8af0801ca028e9be764271c7a61a60d56f2e0947b7b37456df579af7ce0-d_1280",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/vimeo-534133535.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1410603723-0aaefd86fde2e440018894ac9feac02c66c9f8530ed83ed6c0886b01bf1b7de7-d_1280",
+    "original": "1410603723-0aaefd86fde2e440018894ac9feac02c66c9f8530ed83ed6c0886b01bf1b7de7-d_1280",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/vimeo-534133671.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1105648899-2b90df208eb0c1e6162d6febca18f0a3eefd56e80ff87bbdb6e57f895ddc11f1-d_1280",
+    "original": "1105648899-2b90df208eb0c1e6162d6febca18f0a3eefd56e80ff87bbdb6e57f895ddc11f1-d_1280",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/vimeo-534133889.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://i.vimeocdn.com/video/1105650347-8e38a6bb91209bed093c6e4883b172162abc82c021dba2a43406de5c7aee98b4-d_1280",
+    "original": "1105650347-8e38a6bb91209bed093c6e4883b172162abc82c021dba2a43406de5c7aee98b4-d_1280",
+    "project": "bolt-ev-academy",
+    "local": "src/assets/media/vimeo-534134637.jpg"
+  },
+  {
+    "kind": "image",
+    "url": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/1719453026440-WZTKHD103VD07MRL762C/CGT-Thumbnail.png",
+    "original": "CGT-Thumbnail.png",
+    "project": "home",
+    "local": "src/assets/media/wztkhd10-cgt-thumbnail.webp"
+  }
+]

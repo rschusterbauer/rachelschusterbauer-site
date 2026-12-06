@@ -1,0 +1,510 @@
+{
+  "slug": "work/chevy-small-car",
+  "title": "Chevy Small Car",
+  "description": null,
+  "sections": [
+    {
+      "id": "667c4e9370266d38108462df",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/77e46d41-small-car-masthead-3.webp",
+          "alt": "",
+          "width": 3750,
+          "height": 1776,
+          "focal": [
+            0.5,
+            0.5
+          ]
+        },
+        "overlay": 0.36
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c4e9370266d38108462e2",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 11
+      },
+      "blocks": [
+        {
+          "id": "f6a8ba4369e5bd3e0c21",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            4,
+            5,
+            8,
+            12
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Small Cars, Big Fun</h2>"
+        },
+        {
+          "id": "fec53bbbf2c125bfac36",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            4,
+            13,
+            10,
+            23
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">We teamed up with Funny or Die and comedian Al Madrigal to create a tiny talk show and partnered with the amazing folks at Wildlife to create an interactive microsite.</p><pre><code>Role: Associate Creative Director\nMicrosite partner: Wildlife\nVideo production partner: Funny or Die</code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "66c4ec700d71d350eed5a726",
+      "theme": "bright-inverse",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c564edd588a1f680ad235",
+      "theme": "bright-inverse",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 3,
+        "gutter": 50,
+        "aspect": "three-four-vertical",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/578067de-chevy-smalltalkspark-318-web-proreshq-5.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.39,
+              0.46
+            ]
+          },
+          {
+            "src": "media/37fed4e7-chevy-smalltalksonic-358-web-proreshq-3.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.46,
+              0.49
+            ]
+          },
+          {
+            "src": "media/fd80dffc-chevy-smalltalktrak-348-web-proreshq-wm-6.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.6,
+              0.5
+            ]
+          },
+          {
+            "src": "media/436b9105-chevy-smalltalksonic-358-web-proreshq-2.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/1eab522e-chevy-smalltalktrak-348-web-proreshq-wm-7.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/e41d3125-chevy-smalltalkspark-318-web-proreshq-4.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4ec625c058545045b2f0a",
+      "theme": "bright-inverse",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c4e9370266d38108462e5",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 0,
+      "customPadding": 0,
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 20
+      },
+      "blocks": [
+        {
+          "id": "01e0b159afd362b8429b",
+          "mobile": [
+            1,
+            1,
+            8,
+            11
+          ],
+          "desktop": [
+            4,
+            4,
+            21,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250142761",
+          "hash": "9e8324c185",
+          "title": "Small Car Case Study",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250142761.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "667c5797b15f8d4ff09c1d99",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 19,
+        "d": 14
+      },
+      "gap": {
+        "row": 35,
+        "column": 40
+      },
+      "blocks": [
+        {
+          "id": "yui_3_17_2_1_1719332978297_57083",
+          "mobile": [
+            1,
+            2,
+            5,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            8,
+            16
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250141926",
+          "hash": "9368b98605",
+          "title": "Small Talk - Episode 1",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250141926.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "yui_3_17_2_1_1719332978297_59364",
+          "mobile": [
+            5,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            9,
+            5,
+            14,
+            13
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250141831",
+          "hash": "8dcd1db350",
+          "title": "Small Talk - Episode 2",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250141831.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "0578fe677ff9a8acdb6f",
+          "mobile": [
+            9,
+            2,
+            13,
+            10
+          ],
+          "desktop": [
+            5,
+            16,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 3,
+            "desktop": 3
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250141872",
+          "hash": "555bf84d06",
+          "title": "Small Talk - Episode 3",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250141872.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "yui_3_17_2_1_1724153526426_323590",
+          "mobile": [
+            13,
+            2,
+            18,
+            10
+          ],
+          "desktop": [
+            11,
+            14,
+            15,
+            22
+          ],
+          "z": {
+            "mobile": 4,
+            "desktop": 4
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h3>Small Talk with Al Madrigal</h3><p class=\"sqsrte-large\">A three-part video series starring tiny cars, surprise special guests, and a healthy dose of dad jokes. Small cars, big fun.</p>"
+        }
+      ]
+    },
+    {
+      "id": "667cbefb0bab656d1cd86e26",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 50,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/911b2952-small-car-draw.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.44,
+              0.5
+            ]
+          },
+          {
+            "src": "media/2ee9d592-small-car-quiz.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c5cf125493f33e9bc9a43",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 10,
+        "d": 19
+      },
+      "blocks": [
+        {
+          "id": "15fa3c33afe7cf23bb2b",
+          "mobile": [
+            1,
+            2,
+            3,
+            10
+          ],
+          "desktop": [
+            1,
+            7,
+            3,
+            21
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h3 style=\"text-align:center;\">Microsite</h3>"
+        },
+        {
+          "id": "a07d2fc77851723c4fe6",
+          "mobile": [
+            3,
+            2,
+            11,
+            10
+          ],
+          "desktop": [
+            3,
+            4,
+            20,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250142769",
+          "hash": "a90960d09e",
+          "title": "Small Car Hub - Walk Through",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250142769.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "6684a0fcdecc705de0feff4e",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 3
+}

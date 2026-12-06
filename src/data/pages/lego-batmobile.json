@@ -1,0 +1,243 @@
+{
+  "slug": "work/lego-batmobile",
+  "title": "Lego Batmobile",
+  "description": null,
+  "sections": [
+    {
+      "id": "667cd5c75af6824640b95973",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/a02b7f5e-cbm-masthead.webp",
+          "alt": "",
+          "width": 1480,
+          "height": 741,
+          "focal": [
+            0.5,
+            0.5
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cd5c75af6824640b95976",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 10
+      },
+      "blocks": [
+        {
+          "id": "62a371b457c111e262d6",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            8,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>The Chevy Batmobile</h2>"
+        },
+        {
+          "id": "3041cb5cca8d14472b7b",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            11,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">To generate buzz for the LEGO Batman Movie and its collaboration with Chevrolet, we developed a website showcasing the LEGO Batmobile as if it were a real, drivable vehicle.</p><pre><code>Role: Associate Art Director\nCGI: ReelFX</code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "667cd847c913413a0c2426d4",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 7,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "e12618d0ad8217753a7e",
+          "mobile": [
+            1,
+            2,
+            8,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250141709",
+          "hash": "8a56c486d7",
+          "title": "Lego Batman Case Study",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250141709.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "667cd5c75af6824640b95977",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/eb11bd1c-lbm-01.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/f210ad32-lbm-03.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cdb380bab656d1cdf3434",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 93,
+        "d": 174
+      },
+      "blocks": [
+        {
+          "id": "d2acad8c0b613bd2d7a0",
+          "mobile": [
+            1,
+            2,
+            94,
+            10
+          ],
+          "desktop": [
+            1,
+            6,
+            175,
+            22
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "flex-start"
+          },
+          "type": "image",
+          "image": {
+            "src": "media/73c41ded-lego-site.webp",
+            "alt": "",
+            "width": 1480,
+            "height": 10907,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          "fit": "cover",
+          "position": "left"
+        }
+      ]
+    },
+    {
+      "id": "6684a32fec41385d5a25c0d9",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 10
+}

@@ -1,0 +1,395 @@
+{
+  "slug": "work/2019-silverado",
+  "title": "All-New Silverado",
+  "description": null,
+  "sections": [
+    {
+      "id": "667c5ea99c4dd347e2900a06",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/41678c1b-19silv-masthead.webp",
+          "alt": "",
+          "width": 1478,
+          "height": 700,
+          "focal": [
+            0.31640625,
+            0.4862219933041463
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667c5ea99c4dd347e2900a09",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 10
+      },
+      "blocks": [
+        {
+          "id": "6e5ea9342050fb728ff9",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            9,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>2019 Silverado Reveal</h2>"
+        },
+        {
+          "id": "802aa0ba6fd5011f5e96",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            11,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">We crafted a video-packed reveal website to highlight each trim's unique persona, we enlisted real Chevy Truck drivers to share how they use their vehicles.</p><pre><code>Role: Associate Creative Director\nPost: Union Edit\nCGI: Flavor3D</code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "667c5ea99c4dd347e2900a0c",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 6,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "514ce461e634cb627e90",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "video",
+          "src": "/media/video/8c49316b-025e-438a-a227-2280ea05df23.mp4",
+          "poster": "/media/video/8c49316b-025e-438a-a227-2280ea05df23.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "66858cda8fda9b3b7c59f25c",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 0,
+      "customPadding": 0,
+      "align": "middle",
+      "rows": {
+        "m": 9,
+        "d": 16
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/silv-running1.mp4",
+        "poster": "/media/video/silv-running1.jpg",
+        "opacity": 1,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": []
+    },
+    {
+      "id": "66858c03a4450b01d5526c12",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 23,
+        "d": 27
+      },
+      "gap": {
+        "row": 11,
+        "column": 24
+      },
+      "blocks": [
+        {
+          "id": "ead111a9d2133e9700af",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            3,
+            2,
+            15,
+            14
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "299497136",
+          "hash": "d232ea945a",
+          "title": "2019 Silverado - Feature Video: Towing",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-299497136.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "3f3006c62da05cf01cbc",
+          "mobile": [
+            7,
+            2,
+            13,
+            10
+          ],
+          "desktop": [
+            16,
+            2,
+            28,
+            14
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "304436907",
+          "hash": "ce1c0aeabc",
+          "title": "2019 Silverado - Feature Video: Capability",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-304436907.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "cc0ce00421f58c36c46b",
+          "mobile": [
+            13,
+            2,
+            18,
+            10
+          ],
+          "desktop": [
+            3,
+            14,
+            15,
+            26
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "299491938",
+          "hash": "d5076a6523",
+          "title": "2019 Silverado - Feature Video: Durabed",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-299491938.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "1c3420fb38f708063b67",
+          "mobile": [
+            18,
+            2,
+            24,
+            10
+          ],
+          "desktop": [
+            16,
+            14,
+            28,
+            26
+          ],
+          "z": {
+            "mobile": 3,
+            "desktop": 3
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "304437049",
+          "hash": "684869125b",
+          "title": "2019 Silverado - Feature Video: Interior",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-304437049.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "667c675e97ae4d0cbc15bd05",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 3,
+        "gutter": 30,
+        "aspect": "three-four-vertical",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/81c3815c-gwms2268000h-my19-silv-silverado-digital-videos-capability-v.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/7ff8e7cd-gwms2258000h-my19-silv-silverado-digital-videos-towing-v1-90.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/17c67385-gwms2258000h-my19-silv-silverado-digital-videos-towing-v1-90.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.42,
+              0.49
+            ]
+          },
+          {
+            "src": "media/aa641ba0-gwms2238000h-my19-silv-silverado-digital-videos-durabed-v1-6.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.79,
+              0.49
+            ]
+          },
+          {
+            "src": "media/4bb47dd2-gwms2268000h-my19-silv-silverado-digital-videos-capability-v.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.49,
+              0.31
+            ]
+          },
+          {
+            "src": "media/8f76-48f-gwms2278000h-my19-silv-silverado-digital-videos-interior-v1-.webp",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667ce1f25e14a63c2e199006",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 13,
+      "customPadding": 1.3,
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 2
+      },
+      "blocks": []
+    }
+  ],
+  "order": 6
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "work/all-new-equinox",
+  "title": "All-New Equinox",
+  "description": null,
+  "sections": [
+    {
+      "id": "667cdc84d02f2e25bde18584",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/9d3e3ecb-equinox-reveal-mastheads.webp",
+          "alt": "",
+          "width": 1478,
+          "height": 700,
+          "focal": [
+            0.5,
+            0.5
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cdc84d02f2e25bde18587",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 9
+      },
+      "blocks": [
+        {
+          "id": "98b3a7fc0ff09c730908",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            7,
+            13
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>The Equinox Reveal</h2>"
+        },
+        {
+          "id": "300b2fe79b8ff3b91931",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">Teaming up with The Mill and their cutting-edge, fully adjustable car rig, Blackbird, we crafted a breathtaking reveal video for the all-new Equinox.</p><p>Role: Associate Creative Director Production Partner: The Mill</p>"
+        }
+      ]
+    },
+    {
+      "id": "667cdc84d02f2e25bde18588",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 50,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/4ca467f9-equinox12.webp",
+            "alt": "",
+            "width": 960,
+            "height": 540,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/a6810111-grade-ref-0902.jpg",
+            "alt": "",
+            "width": 1920,
+            "height": 1080,
+            "focal": [
+              0.1,
+              0.46
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cdd654778900fdef29f9c",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 16
+      },
+      "blocks": [
+        {
+          "id": "df08e5cd606ad6844099",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            5,
+            17,
+            23
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "250151716",
+          "hash": "0edb3d78d7",
+          "title": "2018 Equinox Reveal",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250151716.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    }
+  ],
+  "order": 11
+}

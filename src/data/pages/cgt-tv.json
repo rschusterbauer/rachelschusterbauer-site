@@ -1,0 +1,208 @@
+{
+  "slug": "work/cgt-tv",
+  "title": "Chevy Game Time",
+  "description": null,
+  "sections": [
+    {
+      "id": "667cc4f3e5e0ed6343212ddd",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/4c6ca41d-cgt-masthead.webp",
+          "alt": "",
+          "width": 1478,
+          "height": 700,
+          "focal": [
+            0.67578125,
+            0.3049188771568375
+          ]
+        },
+        "overlay": 0.15
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc4f3e5e0ed6343212de0",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 14
+      },
+      "blocks": [
+        {
+          "id": "4c8d718bd6ca4dc42bb1",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            9,
+            12
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Chevy Game Time: TV Spot</h2>"
+        },
+        {
+          "id": "822bb21f809f51dc6dd8",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            12,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">To generate excitement for Chevy’s Super Bowl second screen experience, we partnered with the amazing animators at Gentleman Scholar to develop a captivating 30-second commercial airing in the lead-up to the big game.</p><pre><code>Role: Art Director\nMotion design: Scholar </code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "66c4e83381e5c522176bf85a",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc4f3e5e0ed6343212de1",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/9a31b30e-cgt-3.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/6688ae09-cgt-1.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.57,
+              0.49
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4e7ffc394132d9ac5c81d",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc4f3e5e0ed6343212de5",
+      "theme": "light",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 6,
+        "d": 18
+      },
+      "blocks": [
+        {
+          "id": "3552d36adff7c7a40cc2",
+          "mobile": [
+            1,
+            2,
+            7,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "vimeo",
+          "vimeoId": "250504311",
+          "hash": "8789e49f6e",
+          "title": "Chevy Game Time - 30",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-250504311.jpg",
+            "alt": ""
+          }
+        }
+      ]
+    }
+  ],
+  "order": 8
+}

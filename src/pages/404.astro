@@ -1,9 +1,18 @@
 ---
-import Base from '../layouts/Base.astro';
+import BaseLayout from '../layouts/BaseLayout.astro'
 ---
-<Base title="Page not found">
-  <section class="about">
-    <h1>Page not found</h1>
-    <p>That page doesn't exist. <a href="/">See the work</a> instead.</p>
+
+<BaseLayout title="Page not found" headerTone="light">
+  <section class="page-section h-large align-middle" data-theme="black">
+    <div class="content-wrapper">
+      <div class="fluid-engine" style="--rows-m: 6; --rows-d: 8">
+        <div class="fe-block" style="--area-m: 1/2/4/10; --area-d: 2/2/6/20; --z-m: 0; --z-d: 0; --justify-m: flex-end; --justify-d: flex-end">
+          <div class="text-block"><div class="text-block__content"><h1>Page not found</h1></div></div>
+        </div>
+        <div class="fe-block" style="--area-m: 4/2/6/8; --area-d: 6/2/8/8; --z-m: 0; --z-d: 0; --justify-m: center; --justify-d: center">
+          <div class="button-block"><a class="button" href="/">See the work</a></div>
+        </div>
+      </div>
+    </div>
   </section>
-</Base>
+</BaseLayout>

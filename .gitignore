@@ -1,4 +1,28 @@
-node_modules/
+# build output
 dist/
+studio/dist/
 .astro/
+studio/.sanity/
+*.tsbuildinfo
+
+# dependencies
+node_modules/
+
+# Full-resolution originals downloaded from Squarespace. They're backed up to
+# Sanity (npm run media:backup); the site uses the web-sized copies in src/assets.
+.media-cache/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+.dev.vars*
+
+# environment variables (never commit secrets; see .env.example)
+.env
+.env.*
+!.env.example
+studio/.env
+studio/.env.*
+
+# OS / editor
 .DS_Store
+.idea/

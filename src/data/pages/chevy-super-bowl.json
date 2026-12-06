@@ -1,0 +1,329 @@
+{
+  "slug": "work/chevy-super-bowl",
+  "title": "Chevy Super Bowl",
+  "description": null,
+  "sections": [
+    {
+      "id": "667cc9a2d6b8415c14cf9972",
+      "theme": "light",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "image",
+        "image": {
+          "src": "media/4fb828de-rainn-ola-masthead2.webp",
+          "alt": "",
+          "width": 1478,
+          "height": 700,
+          "focal": [
+            0.76171875,
+            0.42029358743239764
+          ]
+        },
+        "overlay": 0
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc9a2d6b8415c14cf9975",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 10
+      },
+      "blocks": [
+        {
+          "id": "6d6c144adace6f08e0e5",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            9,
+            13
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Chevy Super Bowl Pre-Roll &amp; OLA</h2>"
+        },
+        {
+          "id": "edf62ae5377ae844513a",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            9,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">To amp up pre-game views of Chevy's Super Bowl ads, we launched a campaign with Rainn Wilson to draw viewers in.</p><p>Role: Art Director</p>"
+        }
+      ]
+    },
+    {
+      "id": "66c4d1e301ab1e2ba67a81dd",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "667cc9a2d6b8415c14cf9976",
+      "theme": "dark",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/dc7ba949-rainn-1.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/80d0ddcd-rainn3.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4d1fb0d7009126027e27a",
+      "theme": "dark",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    },
+    {
+      "id": "66c4d110f8d5d817f16d52ce",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 10,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "728a6d7443acf8a2a307",
+          "mobile": [
+            1,
+            1,
+            9,
+            11
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            23
+          ],
+          "z": {
+            "mobile": 4,
+            "desktop": 4
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/c2360a86-e173-443c-9409-01711909f995.mp4",
+          "poster": "/media/video/c2360a86-e173-443c-9409-01711909f995.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "667cc9a2d6b8415c14cf997a",
+      "theme": "white-bold",
+      "height": "small",
+      "align": "middle",
+      "rows": {
+        "m": 22,
+        "d": 32
+      },
+      "gap": {
+        "row": 11,
+        "column": 22
+      },
+      "blocks": [
+        {
+          "id": "d0f6a138fb7a076bbaf7",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            5,
+            11,
+            16
+          ],
+          "z": {
+            "mobile": 6,
+            "desktop": 6
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "vimeo",
+          "vimeoId": "1000884873",
+          "hash": null,
+          "title": "Superbowl Pre-Roll",
+          "ratio": 1.7777777777777777,
+          "thumb": {
+            "src": "media/vimeo-1000884873.jpg",
+            "alt": ""
+          }
+        },
+        {
+          "id": "yui_3_17_2_1_1724153526426_216256",
+          "mobile": [
+            9,
+            2,
+            17,
+            10
+          ],
+          "desktop": [
+            3,
+            11,
+            17,
+            27
+          ],
+          "z": {
+            "mobile": 6,
+            "desktop": 6
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/8168ff81-dae5-464c-8dee-e9b7e7b43598.mp4",
+          "poster": "/media/video/8168ff81-dae5-464c-8dee-e9b7e7b43598.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        },
+        {
+          "id": "yui_3_17_2_1_1724153526426_208605",
+          "mobile": [
+            17,
+            2,
+            23,
+            10
+          ],
+          "desktop": [
+            11,
+            5,
+            26,
+            16
+          ],
+          "z": {
+            "mobile": 5,
+            "desktop": 5
+          },
+          "justify": {
+            "mobile": "center",
+            "desktop": "center"
+          },
+          "type": "image",
+          "image": {
+            "src": "media/77b43ebf-rainn-sports-thumbnail.webp",
+            "alt": "",
+            "width": 1940,
+            "height": 1766,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          "fit": "cover",
+          "position": "center"
+        }
+      ]
+    },
+    {
+      "id": "66c4d237f463143abd7210eb",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 2,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 7
+}

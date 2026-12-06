@@ -1,0 +1,18 @@
+---
+import projects from '../data/projects.json'
+import type {Project} from '../lib/types'
+import Img from './Img.astro'
+---
+
+<section class="portfolio-grid" aria-label="Work">
+  {
+    (projects as Project[]).map((p, i) => (
+      <a class="portfolio-grid__item" href={`/work/${p.slug}`}>
+        <Img image={p.thumb} sizes="(min-width: 768px) 46vw, 92vw" eager={i < 2} />
+        <span class="portfolio-grid__overlay">
+          <span class="portfolio-grid__title h3 fluid-text">{p.title}</span>
+        </span>
+      </a>
+    ))
+  }
+</section>

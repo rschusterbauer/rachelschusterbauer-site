@@ -1,0 +1,172 @@
+{
+ "file": "work_all-new-equinox.html",
+ "title": "All-New Equinox \u2014 Rachel Schusterbauer",
+ "description": "",
+ "ogImage": "http://static1.squarespace.com/static/667af06da1c9800569662e9b/667af089f5fe704ca3349a68/667cdc84d02f2e25bde18595/1719676416836/Equinox-Reveal-Thumbnail.png?format=1500w",
+ "sections": [
+  {
+   "id": "667cdc84d02f2e25bde18584",
+   "theme": "black",
+   "height": "large",
+   "customHeight": 85,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "bgImage": {
+    "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/9d3e3ecb-cdd4-441b-b023-ed7ce8732347/Equinox-Reveal-Mastheads.png",
+    "focal": "0.5,0.5",
+    "size": "1478x700",
+    "effect": "none"
+   },
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": 1
+   },
+   "blocks": [],
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"black\" class='page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--large content-width--wide horizontal-alignment--center vertical-alignment--middle has-background black' data-section-id=\"667cdc84d02f2e25bde18584\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundImage&quot;: { &quot;id&quot;: &quot;667cdcf5218d0a1a9eab1364&quot;, &quot;recordType&quot;: 2, &quot;addedOn&quot;: 1719459061275, &quot;updatedOn&quot;: 1719676416817, &quot;workflowState&quot;: 1, &quot;publishOn&quot;: 1719459061275, &quot;authorId&quot;: &quot;53288b4ce4b0da5800e8d1da&quot;, &quot;systemDataId&quot;: &quot;9d3e3ecb-cdd4-441b-b023-ed7ce8732347&quot;, &quot;systemDataVariants&quot;: &quot;1478x700,100w,300w,500w,750w,1000w&quot;, &quot;systemDataSourceType&quot;: &quot;PNG&quot;, &quot;filename&quot;: &quot;Equinox-Reveal-Mastheads.png&quot;, &quot;mediaFocalPoint&quot;: { &quot;x&quot;: 0.5, &quot;y&quot;: 0.5, &quot;source&quot;: 3 }, &quot;colorData&quot;: { &quot;topLeftAverage&quot;: &quot;50555c&quot;, &quot;topRightAverage&quot;: &quot;b5c8e3&quot;, &quot;bottomLeftAverage&quot;: &quot;2c3b51&quot;, &quot;bottomRightAverage&quot;: &quot;443f45&quot;, &quot;centerAverage&quot;: &quot;454c56&quot;, &quot;suggestedBgColor&quot;: &quot;4d515c&quot; }, &quot;urlId&quot;: &quot;z0vgzt4xw2h3shxdwpxlvt5c85whkj&quot;, &quot;title&quot;: &quot;&quot;, &quot;body&quot;: null, &quot;likeCount&quot;: 0, &quot;commentCount&quot;: 0, &quot;publicCommentCount&quot;: 0, &quot;commentState&quot;: 2, &quot;unsaved&quot;: false, &quot;assetUrl&quot;: &quot;https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/9d3e3ecb-cdd4-441b-b023-ed7ce8732347/Equinox-Reveal-Mastheads.png&quot;, &quot;contentType&quot;: &quot;image/png&quot;, &quot;items&quot;: [ ], &quot;pushedServices&quot;: { }, &quot;pendingPushedServices&quot;: { }, &quot;originalSize&quot;: &quot;1478x700&quot;, &quot;recordTypeLabel&quot;: &quot;image&quot; }, &quot;imageOverlayOpacity&quot;: 0.15, &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;sectionHeight&quot;: &quot;section-height--large&quot;, &quot;customSectionHeight&quot;: 85, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;customContent"
+  },
+  {
+   "id": "667cdc84d02f2e25bde18587",
+   "theme": "light-bold",
+   "height": "custom",
+   "customHeight": 10,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "padding-top: calc(10vmax / 10); padding-bottom: calc(10vmax / 10);",
+   "style": "min-height: 10vh;",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 12,
+    "d": 9
+   },
+   "blocks": [
+    {
+     "id": "98b3a7fc0ff09c730908",
+     "m": "3/2/6/10",
+     "mz": 0,
+     "d": "5/4/7/13",
+     "dz": 0,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<h2 style=\"white-space:pre-wrap;\">The Equinox Reveal</h2>"
+    },
+    {
+     "id": "300b2fe79b8ff3b91931",
+     "m": "6/2/12/10",
+     "mz": 1,
+     "d": "5/14/10/24",
+     "dz": 1,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "text",
+     "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\">Teaming up with The Mill and their cutting-edge, fully adjustable car rig, Blackbird, we crafted a breathtaking reveal video for the all-new Equinox.</p><p class=\"\" style=\"white-space:pre-wrap;\">Role: Associate Creative Director Production Partner: The Mill</p>"
+    }
+   ]
+  },
+  {
+   "id": "667cdc84d02f2e25bde18588",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": null,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 1,
+    "d": null
+   },
+   "blocks": [],
+   "gallery": {
+    "props": {
+     "aspectRatio": "square",
+     "scrollAnimation": "site-default",
+     "gutter": 50,
+     "numColumns": 2,
+     "width": "inset",
+     "lightboxEnabled": false
+    },
+    "kind": "grid",
+    "images": [
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4ca467f9-095b-4bf3-ab1a-60e880c9c1d4/equinox12.png",
+      "dims": "960x540",
+      "focal": "0.5,0.5",
+      "alt": "equinox12.png",
+      "href": null,
+      "caption": ""
+     },
+     {
+      "src": "https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/a6810111-30dc-408e-8488-9ea2a75dbb7d/grade_ref_0902.jpg",
+      "dims": "1920x1080",
+      "focal": "0.1,0.46",
+      "alt": "grade_ref_0902.jpg",
+      "href": null,
+      "caption": ""
+     }
+    ]
+   },
+   "raw": "<section data-test=\"page-section\" data-section-theme=\"light\" class='page-section gallery-section full-bleed-section background-width--full-bleed section-height--medium content-width--wide horizontal-alignment--center vertical-alignment--middle light' data-section-id=\"667cdc84d02f2e25bde18588\" data-controller=\"SectionWrapperController\" data-current-styles=\"{ &quot;backgroundWidth&quot;: &quot;background-width--full-bleed&quot;, &quot;imageOverlayOpacity&quot;: 0.15, &quot;sectionHeight&quot;: &quot;section-height--medium&quot;, &quot;horizontalAlignment&quot;: &quot;horizontal-alignment--center&quot;, &quot;verticalAlignment&quot;: &quot;vertical-alignment--middle&quot;, &quot;contentWidth&quot;: &quot;content-width--wide&quot;, &quot;sectionAnimation&quot;: &quot;none&quot;, &quot;backgroundMode&quot;: &quot;image&quot;, &quot;sectionTheme&quot;: &quot;light&quot;, &quot;backgroundImage&quot;: null }\" data-current-context=\"{ &quot;video&quot;: { &quot;playbackSpeed&quot;: 0.5, &quot;filter&quot;: 1, &quot;filterStrength&quot;: 0, &quot;zoom&quot;: 0 }, &quot;backgroundImageId&quot;: null, &quot;backgroundMediaEffect&quot;: null, &quot;divider&quot;: { &quot;enabled&quot;: false }, &quot;typeName&quot;: &quot;portfolio-grid-overlay&quot; }\" data-animation=\"none\" data-json-schema-section data-sqsp-section=\"gallery\" > <div class=\"section-border\" > <div class=\"section-background\"> </div> </div> <div class='content-wrapper' style=' ' > <div class=\"content\" > <div class=\"gallery gallery-section-wrapper\" style=\"min-height: 100px;\"> <div class=\"gallery\" style=\"min-height: 100px;\"> <!-- Gallery Grid --><div class=\"gallery-grid gallery-grid--layout-grid\" data-controller=\"GalleryGrid\" data-section-id=\"667cdc84d02f2e25bde18588\" data-animation=\"site-default\" data-lightbox=\"\" data-width=\"inset\" data-aspect-ratio=\"square\" data-columns=\"2\" data-gutter=\"50\" data-props='{ \"aspectRatio\": \"square\", \"scrollAnimation\": \"site-default\", \"gutter\": 50, \"numColumns\": 2, \"width\": \"inset\", \"lightboxEnabled\": false }' data-show-captions=\"false\" data-test=\"gallery-grid-simple\" > <div class=\"gallery-grid-wrapper\"> <figure class=\"gallery-grid-item\"> <div class=\"gallery-grid-item-wrapper\" data-animation-role=\"image\"> <img data-src=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4ca467f9-095b-4bf3-ab1a-60e880c9c1d4/equinox12.png\" data-image=\"https://images.squarespace-cdn.com/content/v1/667af06da1c9800569662e9b/4ca467f9-095b-4bf3-ab1a-60e880c9c1d4/equinox12.png\" data"
+  },
+  {
+   "id": "667cdd654778900fdef29f9c",
+   "theme": "light",
+   "height": "medium",
+   "customHeight": 1,
+   "vAlign": "middle",
+   "bgMode": "image",
+   "overlay": 0.15,
+   "bgWidth": "background-width--full-bleed",
+   "typeName": "portfolio-grid-overlay",
+   "padding": "",
+   "style": "",
+   "gap": [
+    11.0,
+    11.0
+   ],
+   "rows": {
+    "m": 8,
+    "d": 16
+   },
+   "blocks": [
+    {
+     "id": "df08e5cd606ad6844099",
+     "m": "1/2/9/10",
+     "mz": 2,
+     "d": "1/5/17/23",
+     "dz": 2,
+     "mj": "flex-start",
+     "dj": "flex-start",
+     "type": "video",
+     "vimeo": {
+      "id": "250151716",
+      "h": "0edb3d78d7"
+     },
+     "arCss": null
+    }
+   ]
+  }
+ ]
+}

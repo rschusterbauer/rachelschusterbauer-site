@@ -1,0 +1,204 @@
+{
+  "slug": "work/e-ray",
+  "title": "Corvette e-Ray",
+  "description": null,
+  "sections": [
+    {
+      "id": "667d857b91341c5d3b33c8cf",
+      "theme": "black",
+      "height": "large",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/eray-masthead-3.mp4",
+        "poster": "/media/video/eray-masthead-3.jpg",
+        "opacity": 1,
+        "ratio": 2.5
+      },
+      "blocks": []
+    },
+    {
+      "id": "667d857b91341c5d3b33c8d2",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 19,
+        "d": 13
+      },
+      "blocks": [
+        {
+          "id": "54d34b8d65c8522ade00",
+          "mobile": [
+            5,
+            2,
+            19,
+            10
+          ],
+          "desktop": [
+            5,
+            12,
+            14,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">Clients asked us to develop an innovative E-Ray Reveal strategy to differentiate E-Ray from Stingray and Z06 and stand out from competitors. Collaborating with the social and brand teams, we created dynamic running footage videos showcasing the duality of the new E-Ray and its 4-wheel drive capabilities. We also partnered with Unicorns &amp; Unicorns to create an advanced powertrain and engine component, exciting Corvette fans about the electrified tech in the E-Ray.</p><pre><code>Role: Creative Director \nCGI + Interactive: Unicorns &amp; Unicorns</code></pre>"
+        },
+        {
+          "id": "260a42e796f031ff0498",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            4,
+            12,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Corvette e-Ray</h2>"
+        }
+      ]
+    },
+    {
+      "id": "667efde731e0fc69ab772c6c",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "64fa0bb87756b5ca69b8",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/84536ee1-f780-41c4-939a-a6f445fc456c.mp4",
+          "poster": "/media/video/84536ee1-f780-41c4-939a-a6f445fc456c.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "667db7bc0ab5cd582401f255",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 30,
+        "aspect": "square",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/faafdcfb-eray-2.webp",
+            "alt": "",
+            "width": 2049,
+            "height": 1214,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/29277f0b-eray-6.webp",
+            "alt": "",
+            "width": 2049,
+            "height": 1214,
+            "focal": [
+              0.5,
+              0.06
+            ]
+          },
+          {
+            "src": "media/b45bcc39-eray-7.webp",
+            "alt": "",
+            "width": 2049,
+            "height": 1214,
+            "focal": [
+              0.44,
+              0.48
+            ]
+          },
+          {
+            "src": "media/9f798663-eray-3.webp",
+            "alt": "",
+            "width": 2049,
+            "height": 1214,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "667d857b91341c5d3b33c8d7",
+      "theme": "light",
+      "height": "custom",
+      "customHeight": 1,
+      "customPadding": 0.1,
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "blocks": []
+    }
+  ],
+  "order": 5
+}

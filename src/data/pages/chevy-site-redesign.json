@@ -1,0 +1,231 @@
+{
+  "slug": "work/chevy-site-redesign",
+  "title": "Evolving Chevy Digital​",
+  "description": null,
+  "sections": [
+    {
+      "id": "66802e004d743030d7c6a1a3",
+      "theme": "black",
+      "height": "large",
+      "align": "top",
+      "rows": {
+        "m": 1,
+        "d": 1
+      },
+      "background": {
+        "type": "video",
+        "src": "/media/video/redesign-masthead-3.mp4",
+        "poster": "/media/video/redesign-masthead-3.jpg",
+        "opacity": 1,
+        "ratio": 1.7777777777777777
+      },
+      "blocks": []
+    },
+    {
+      "id": "66802e004d743030d7c6a1a6",
+      "theme": "light-bold",
+      "height": "custom",
+      "customHeight": 10,
+      "customPadding": 1,
+      "align": "middle",
+      "rows": {
+        "m": 12,
+        "d": 9
+      },
+      "blocks": [
+        {
+          "id": "bb47d9734d32f9d2d6ea",
+          "mobile": [
+            3,
+            2,
+            6,
+            10
+          ],
+          "desktop": [
+            5,
+            5,
+            10,
+            14
+          ],
+          "z": {
+            "mobile": 0,
+            "desktop": 0
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<h2>Evolving Chevy Digital</h2>"
+        },
+        {
+          "id": "b4dcfd771c590fa2f7b7",
+          "mobile": [
+            6,
+            2,
+            12,
+            10
+          ],
+          "desktop": [
+            5,
+            14,
+            10,
+            24
+          ],
+          "z": {
+            "mobile": 1,
+            "desktop": 1
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "text",
+          "html": "<p class=\"sqsrte-large\">The assignment: to create a transformative experience to reinforce Chevy's voice for the next century. Informed by rigorous testing, industry best practices, comprehensive data analysis and benchmarking. </p><pre><code>Role: Creative Director </code></pre>"
+        }
+      ]
+    },
+    {
+      "id": "66830f121ba0956873e08630",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 16
+      },
+      "blocks": [
+        {
+          "id": "b0c7b8baaef527704038",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            17,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0.mp4",
+          "poster": "/media/video/c88eb8c8-63c0-4e1b-a9a4-e309a92f10f0.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    },
+    {
+      "id": "66831655b2811405b6a64c6b",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 1,
+        "d": null
+      },
+      "gallery": {
+        "layout": "grid",
+        "columns": 2,
+        "gutter": 50,
+        "aspect": "three-four-vertical",
+        "width": "inset",
+        "rowHeight": null,
+        "images": [
+          {
+            "src": "media/c4844db0-img1.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/da5e7b95-img3.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/d7f1c008-img4.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "src": "media/f8827a44-img5.webp",
+            "alt": "",
+            "width": 1200,
+            "height": 1200,
+            "focal": [
+              0.5,
+              0.5
+            ]
+          }
+        ]
+      },
+      "blocks": []
+    },
+    {
+      "id": "66844e68a046831d3f96518a",
+      "theme": "light",
+      "height": "medium",
+      "align": "middle",
+      "rows": {
+        "m": 8,
+        "d": 17
+      },
+      "blocks": [
+        {
+          "id": "42ee6677907ad688020d",
+          "mobile": [
+            1,
+            2,
+            9,
+            10
+          ],
+          "desktop": [
+            1,
+            4,
+            18,
+            24
+          ],
+          "z": {
+            "mobile": 2,
+            "desktop": 2
+          },
+          "justify": {
+            "mobile": "flex-start",
+            "desktop": "flex-start"
+          },
+          "type": "video",
+          "src": "/media/video/ead2c4fd-c406-40c6-b2a2-3e06d6fa062d.mp4",
+          "poster": "/media/video/ead2c4fd-c406-40c6-b2a2-3e06d6fa062d.jpg",
+          "ratio": 1.7777777777777777,
+          "controls": false
+        }
+      ]
+    }
+  ],
+  "order": 0
+}

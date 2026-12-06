@@ -1,0 +1,62 @@
+---
+import type {Section} from '../lib/types'
+import Img from './Img.astro'
+import Block from './Block.astro'
+import Gallery from './Gallery.astro'
+
+interface Props {
+  section: Section
+  first?: boolean
+}
+const {section: s, first = false} = Astro.props
+
+const style = [
+  s.height === 'custom' && s.customHeight != null ? `--custom-height: ${s.customHeight}vh` : '',
+  s.height === 'custom' ? `--custom-padding: ${s.customPadding ?? 0}vmax` : '',
+]
+  .filter(Boolean)
+  .join('; ')
+const bg = s.background
+---
+
+{
+  s.gallery ? (
+    <Gallery gallery={s.gallery} theme={s.theme} first={first} />
+  ) : (
+    <section class={`page-section h-${s.height} align-${s.align}`} data-theme={s.theme} style={style || undefined}>
+      {bg && (
+        <div class="section-background" aria-hidden="true">
+          {bg.type === 'video' ? (
+            <video
+              class="bg-video"
+              style={bg.opacity < 1 ? `opacity: ${bg.opacity}` : undefined}
+              src={bg.src}
+              poster={bg.poster}
+              muted
+              loop
+              playsinline
+              autoplay
+              preload={first ? 'auto' : 'none'}
+              data-autoplay
+            />
+          ) : (
+            <>
+              <Img image={bg.image} eager={first} sizes="100vw" />
+              {bg.overlay > 0 && <div class="section-background__overlay" style={`opacity: ${bg.overlay}`} />}
+            </>
+          )}
+        </div>
+      )}
+      <div class="content-wrapper">
+        <div
+          class="fluid-engine"
+          style={`--rows-m: ${s.rows.m}; --rows-d: ${s.rows.d ?? s.rows.m}${s.gap ? `; --row-gap: ${s.gap.row}px; --col-gap: ${s.gap.column}px` : ''}`}
+        >
+          {s.blocks.map((b) => (
+            <Block block={b} eager={first} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

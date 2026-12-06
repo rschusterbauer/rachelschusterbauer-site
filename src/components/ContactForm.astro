@@ -1,0 +1,30 @@
+---
+// Posts to the Worker at /api/contact (worker/index.js), which emails the
+// message with Resend. Works without JavaScript; with it, shows the result inline.
+---
+
+<form class="contact-form" method="post" action="/api/contact" data-contact-form>
+  <fieldset>
+    <legend class="fluid-text">Name</legend>
+    <div class="name-row">
+      <div>
+        <label for="cf-first">First Name <span class="req">(required)</span></label>
+        <input id="cf-first" name="firstName" autocomplete="given-name" required />
+      </div>
+      <div>
+        <label for="cf-last">Last Name <span class="req">(required)</span></label>
+        <input id="cf-last" name="lastName" autocomplete="family-name" required />
+      </div>
+    </div>
+  </fieldset>
+  <div class="field">
+    <label class="fluid-text" for="cf-email">Email <span class="req">(required)</span></label>
+    <input id="cf-email" name="email" type="email" autocomplete="email" required />
+  </div>
+  <div class="hp" aria-hidden="true">
+    <label for="cf-company">Company</label>
+    <input id="cf-company" name="company" tabindex="-1" autocomplete="off" />
+  </div>
+  <button class="button" type="submit">Send</button>
+  <p class="contact-form__status" role="status" aria-live="polite"></p>
+</form>

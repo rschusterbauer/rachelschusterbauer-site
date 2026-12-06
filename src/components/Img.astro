@@ -1,0 +1,56 @@
+---
+// Responsive image. Static images get AVIF/WebP at several widths; animated
+// thumbnails (former GIFs) play as animated WebP, with a still frame for
+// people who've asked their device to reduce motion.
+import {Picture, getImage} from 'astro:assets'
+import {asset, objectPosition, type ImageRef} from '../lib/media'
+
+interface Props {
+  image: ImageRef
+  sizes?: string
+  eager?: boolean
+  class?: string
+  alt?: string
+}
+const {image, sizes = '100vw', eager = false, class: className, alt} = Astro.props
+const style = image.focal ? `object-position: ${objectPosition(image.focal)}` : undefined
+const altText = alt ?? image.alt ?? ''
+
+let poster: Awaited<ReturnType<typeof getImage>> | undefined
+if (image.anim && image.poster) {
+  poster = await getImage({src: asset(image.poster), format: 'webp', width: 1300})
+}
+const src = image.src ? asset(image.src) : undefined
+const widths = src ? [480, 800, 1200, 1600, 2000, 2560].filter((w) => w < src.width).concat(src.width) : []
+---
+
+{
+  image.anim ? (
+    <picture class={className}>
+      {poster && <source media="(prefers-reduced-motion: reduce)" srcset={poster.src} type="image/webp" />}
+      <img
+        src={image.anim}
+        alt={altText}
+        width={image.width}
+        height={image.height}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        style={style}
+      />
+    </picture>
+  ) : src ? (
+    <Picture
+      src={src}
+      alt={altText}
+      widths={widths}
+      sizes={sizes}
+      formats={['avif', 'webp']}
+      fallbackFormat="jpg"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
+      decoding="async"
+      class={className}
+      style={style}
+    />
+  ) : null
+}

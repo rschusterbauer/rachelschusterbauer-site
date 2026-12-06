@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "chevy-site-redesign",
+    "title": "Evolving Chevy Digital",
+    "thumb": {
+      "anim": "/media/anim/4w6r04an-redesign-gif-1.webp",
+      "poster": "media/4w6r04an-redesign-gif-1.jpg",
+      "alt": "",
+      "width": 1080,
+      "height": 1080,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "bolt-ev-academy",
+    "title": "Bolt EV Academy",
+    "thumb": {
+      "anim": "/media/anim/zlpjcypf-bolt-ev-academy-v1.webp",
+      "poster": "media/zlpjcypf-bolt-ev-academy-v1.jpg",
+      "alt": "",
+      "width": 1000,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "ev-onboarding",
+    "title": "Chevy EV Onboarding",
+    "thumb": {
+      "anim": "/media/anim/b5dgvsz4-ev-onboarding-landing-v3.webp",
+      "poster": "media/b5dgvsz4-ev-onboarding-landing-v3.jpg",
+      "alt": "",
+      "width": 800,
+      "height": 600,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "chevy-small-car",
+    "title": "Chevy Small Car",
+    "thumb": {
+      "anim": "/media/anim/8kj1nzdc-small-car4.webp",
+      "poster": "media/8kj1nzdc-small-car4.jpg",
+      "alt": "",
+      "width": 1209,
+      "height": 921,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "silverado-ev-reveal",
+    "title": "Silverado EV Reveal",
+    "thumb": {
+      "anim": "/media/anim/gha4r512-sev-battery-v2.webp",
+      "poster": "media/gha4r512-sev-battery-v2.jpg",
+      "alt": "",
+      "width": 1000,
+      "height": 1000,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "e-ray",
+    "title": "Corvette e-Ray",
+    "thumb": {
+      "src": "media/odbp7k75-eray-thumb.webp",
+      "alt": "",
+      "width": 2049,
+      "height": 1214,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "2019-silverado",
+    "title": "All-New Silverado",
+    "thumb": {
+      "src": "media/fj5vislw-2019-silverado-thumb.webp",
+      "alt": "",
+      "width": 3000,
+      "height": 1632,
+      "focal": [
+        0.6667762994766235,
+        0.4256150424480438
+      ]
+    }
+  },
+  {
+    "slug": "chevy-super-bowl",
+    "title": "Chevy Super Bowl",
+    "thumb": {
+      "src": "media/msplw713-rainn-sports-thumbnail.webp",
+      "alt": "",
+      "width": 1940,
+      "height": 1766,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "cgt-tv",
+    "title": "Chevy Game Time",
+    "thumb": {
+      "src": "media/wztkhd10-cgt-thumbnail.webp",
+      "alt": "",
+      "width": 1583,
+      "height": 1080,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "chevy-ev-life",
+    "title": "Chevy EV Life",
+    "thumb": {
+      "anim": "/media/anim/o6mc6g44-chevy-life-thumb2.webp",
+      "poster": "media/o6mc6g44-chevy-life-thumb2.jpg",
+      "alt": "",
+      "width": 1289,
+      "height": 914,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "lego-batmobile",
+    "title": "Lego Batmobile",
+    "thumb": {
+      "src": "media/r473rw6v-batmobile-thumb2.webp",
+      "alt": "",
+      "width": 1500,
+      "height": 1500,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  {
+    "slug": "all-new-equinox",
+    "title": "All-New Equinox",
+    "thumb": {
+      "src": "media/uxe6yxmm-equinox-reveal-thumbnail.webp",
+      "alt": "",
+      "width": 1920,
+      "height": 1661,
+      "focal": [
+        0.5,
+        0.5
+      ]
+    }
+  }
+]
