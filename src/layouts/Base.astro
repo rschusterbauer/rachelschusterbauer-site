@@ -1,0 +1,36 @@
+---
+import '../styles/global.css';
+const { title, description = 'Rachel Schusterbauer is a multidisciplinary creative leader working across UX, brand experience, creative direction and interaction design.', image } = Astro.props;
+const fullTitle = title ? `${title} | Rachel Schusterbauer` : 'Rachel Schusterbauer';
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={image} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="/">Rachel Schusterbauer</a>
+      <nav aria-label="Main">
+        <a href="/" aria-current={path === '/' || path.startsWith('/work') ? 'page' : undefined}>Work</a>
+        <a href="/about" aria-current={path.startsWith('/about') ? 'page' : undefined}>About</a>
+        <a href="https://www.linkedin.com/in/rachelschusterbauer/" rel="me">LinkedIn</a>
+      </nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <p>Let's chat: <a href="mailto:rachelschusterbauer@gmail.com">rachelschusterbauer@gmail.com</a></p>
+      <p>© {new Date().getFullYear()} Rachel Schusterbauer</p>
+    </footer>
+  </body>
+</html>

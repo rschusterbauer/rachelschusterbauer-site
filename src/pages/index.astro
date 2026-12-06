@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { projects } from '../lib/projects.js';
+import { img } from '../lib/media.js';
+---
+<Base>
+  <section class="intro">
+    <h1>Rachel Schusterbauer</h1>
+    <p class="lede">Creative leader across UX &amp; UI, brand experience, creative direction and interaction design.</p>
+  </section>
+  <ul class="grid" role="list">
+    {projects.map((p) => (
+      <li>
+        <a class="card" href={`/work/${p.slug}`}>
+          <img src={img(p.thumb)} alt="" loading="lazy" decoding="async" />
+          <span class="card-title">{p.title}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>
