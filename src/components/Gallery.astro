@@ -22,7 +22,7 @@ const ASPECT: Record<string, string> = {
   'sixteen-nine-widescreen': '16 / 9',
 }
 const aspect = ASPECT[g.aspect] ?? '1 / 1'
-const sizes = `(min-width: 768px) ${Math.round(92 / g.columns)}vw, 92vw`
+const sizes = `(min-width: 768px) ${Math.round(92 / g.columns)}vw, ${g.columns > 1 ? 46 : 92}vw`
 ---
 
 <section

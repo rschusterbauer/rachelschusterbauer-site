@@ -65,7 +65,7 @@ form?.addEventListener('submit', async (e) => {
   try {
     const res = await fetch(form.action, {method: 'POST', body: new FormData(form), headers: {Accept: 'application/json'}})
     const data = await res.json().catch(() => ({}))
-    if (!res.ok) throw new Error(data.error || 'Something went wrong.')
+    if (!res.ok) throw new Error(data.outcome === 'invalid' ? 'Please check the fields above.' : 'Something went wrong.')
     form.reset()
     status.textContent = 'Thank you!'
   } catch (err) {
@@ -74,3 +74,11 @@ form?.addEventListener('submit', async (e) => {
     button.disabled = false
   }
 })
+
+// Without JavaScript the Worker redirects back with ?sent=1 or ?error=1.
+if (form) {
+  const params = new URLSearchParams(location.search)
+  const status = form.querySelector<HTMLElement>('.contact-form__status')!
+  if (params.has('sent')) status.textContent = 'Thank you!'
+  if (params.has('error')) status.textContent = 'Something went wrong. You can also email me at rachelschusterbauer@gmail.com.'
+}

@@ -73,7 +73,7 @@ const sizes = `(min-width: 768px) ${Math.min(100, Math.round((span / 24) * 92))}
 
   {
     b.type === 'vimeo' && (
-      <div class="video-block">
+      <div class="video-block video-block--vimeo">
         <Vimeo id={b.vimeoId} hash={b.hash} title={b.title} ratio={b.ratio} thumb={b.thumb} sizes={sizes} />
       </div>
     )

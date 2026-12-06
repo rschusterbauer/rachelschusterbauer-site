@@ -18,7 +18,7 @@
     "deploy": "astro build && wrangler deploy",
     "media:fetch": "node scripts/migrate/fetch-media.mjs",
     "media:videos": "node scripts/migrate/fetch-videos.mjs",
-    "media:backup": "node --env-file=.env scripts/backup-to-sanity.mjs",
+    "media:backup": "node --env-file-if-exists=.env scripts/backup-to-sanity.mjs",
     "studio": "npm run dev --workspace studio",
     "studio:deploy": "npm run deploy --workspace studio"
   },
