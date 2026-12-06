@@ -44,32 +44,6 @@
           },
           "type": "text",
           "html": "<h1>Rachel<br>Schusterbauer</h1>"
-        },
-        {
-          "id": "yui_3_17_2_1_1724117645546_94794",
-          "mobile": [
-            3,
-            2,
-            6,
-            7
-          ],
-          "desktop": [
-            6,
-            2,
-            9,
-            7
-          ],
-          "z": {
-            "mobile": 2,
-            "desktop": 2
-          },
-          "justify": {
-            "mobile": "center",
-            "desktop": "center"
-          },
-          "type": "button",
-          "text": "Connect",
-          "href": "mailto:rachelschusterbauer@gmail.com"
         }
       ]
     },

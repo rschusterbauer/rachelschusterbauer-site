@@ -17,7 +17,6 @@ export type Block = Base &
     | {type: 'video'; src: string; poster: string; ratio: number; controls: boolean}
     | {type: 'vimeo'; vimeoId: string; hash: string | null; title: string; ratio: number; thumb: ImageRef | null}
     | {type: 'marquee'; items: string[]; speed: number; background: string}
-    | {type: 'form'}
   )
 
 export type Section = {

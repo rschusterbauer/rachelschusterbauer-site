@@ -10,7 +10,7 @@ It's a one-to-one rebuild of the Squarespace site. Page layouts come straight fr
 npm install
 npm run dev        # http://localhost:4321
 npm run build      # static site in dist/
-npm run preview    # build, then serve with the Worker (tests the contact form)
+npm run preview    # build, then serve it the way Cloudflare will
 ```
 
 ## Where things live
@@ -23,17 +23,8 @@ npm run preview    # build, then serve with the Worker (tests the contact form)
 | Animated GIFs (as animated WebP) | `public/media/anim/` |
 | Background and inline videos | `public/media/video/` |
 | Styles | `src/styles/global.css` |
-| Contact form endpoint | `worker/index.js` |
 
 Each block in a page file has a `mobile` and `desktop` grid area (`[rowStart, colStart, rowEnd, colEnd]`), matching Squarespace's Fluid Engine: 8 columns on phones and 24 from 768px up. To change text, edit the block's `html`. To swap an image, replace the file in `src/assets/media/` and keep the same name.
-
-## Contact form
-
-The About page form posts to `/api/contact`. Only `/api/*` runs the Worker; everything else is served as static files. The Worker emails the message with [Resend](https://resend.com).
-
-1. Verify `rachelschusterbauer.com` in Resend, or change `CONTACT_FROM_EMAIL` in `wrangler.jsonc` to an address on a domain you've already verified.
-2. Add the API key: `npx wrangler secret put RESEND_API_KEY`. For local testing, put `RESEND_API_KEY=...` in `.dev.vars`.
-3. Optional: to add Turnstile, set `TURNSTILE_SECRET_KEY` the same way and add the widget to `src/components/ContactForm.astro`.
 
 ## Deploy
 

@@ -6,9 +6,6 @@ interface Props {
   tone?: 'light' | 'dark'
 }
 const {tone = 'light'} = Astro.props
-const path = Astro.url.pathname.replace(/\.html$/, '')
-const onWork = path === '/' || path.startsWith('/work')
-const onAbout = path.startsWith('/about')
 ---
 
 <header class="site-header" style={tone === 'dark' ? '--nav-color: var(--black)' : undefined}>
@@ -16,12 +13,7 @@ const onAbout = path.startsWith('/about')
     <a class="site-header__logo" href="/" aria-label="Rachel Schusterbauer, home">
       <img src={site.logo.anim} alt="" width="110" height="110" fetchpriority="high" />
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-      <span></span>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a class="fluid-text" href="/" aria-current={onWork ? 'page' : undefined}>Work</a>
-      <a class="fluid-text" href="/about" aria-current={onAbout ? 'page' : undefined}>About</a>
+    <nav class="site-nav" id="site-nav" aria-label="Social">
       <a class="site-nav__social" href="https://www.linkedin.com/in/rachelschusterbauer/" rel="me" aria-label="LinkedIn">
         <svg class="icon-linkedin" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"></path></svg>
       </a>

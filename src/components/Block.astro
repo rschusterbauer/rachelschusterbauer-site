@@ -3,7 +3,6 @@ import type {Block} from '../lib/types'
 import Img from './Img.astro'
 import Vimeo from './Vimeo.astro'
 import Marquee from './Marquee.astro'
-import ContactForm from './ContactForm.astro'
 
 interface Props {
   block: Block
@@ -81,5 +80,4 @@ const sizes = `(min-width: 768px) ${Math.min(100, Math.round((span / 24) * 92))}
 
   {b.type === 'marquee' && <Marquee items={b.items} speed={b.speed} />}
 
-  {b.type === 'form' && <ContactForm />}
 </div>
