@@ -60,7 +60,8 @@ for (const v of videos) {
   try {
     if (!(await exists(original))) {
       const stream = await bestStream(v.url)
-      await run('ffmpeg', ['-loglevel', 'error', '-y', '-i', stream, '-c', 'copy', '-bsf:a', 'aac_adtstoasc', '-movflags', '+faststart', original])
+      // Squarespace's segment URLs have no file extension, which ffmpeg refuses by default.
+      await run('ffmpeg', ['-loglevel', 'error', '-y', '-extension_picky', '0', '-i', stream, '-c', 'copy', '-bsf:a', 'aac_adtstoasc', '-movflags', '+faststart', original])
     }
     if (!(await exists(web))) {
       await run('ffmpeg', [
